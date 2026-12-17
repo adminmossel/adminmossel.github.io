@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>M&amp;M Mossel — adminmossel</title>
-<meta name="description" content="M&amp;M Mossel — persoonlijk portfolio van adminmossel uit Meppel. Webapps, websites, tools en eigen projecten.">
-<meta property="og:title" content="M&amp;M Mossel — werk van adminmossel">
+<title>adminmossel — portfolio</title>
+<meta name="description" content="Portfolio van adminmossel uit Meppel: websites, webapps, browsertools en eigen projecten.">
+<meta property="og:title" content="adminmossel — persoonlijk portfolio">
 <meta property="og:description" content="Webapps, websites, tools en eigen projecten, gebouwd door adminmossel in Meppel.">
 <meta name="theme-color" content="#f5f7fb">
 <style>
@@ -240,7 +240,7 @@ footer{background:var(--bg2);border-top:1px solid var(--line);padding:5rem 2rem 
   .dw-tile{height:158px}
 }
 
-/* M&M Mossel — persoonlijke stijl, lichte basis en behoud van de interactieve onderdelen */
+/* adminmossel — persoonlijke stijl, lichte basis en behoud van de interactieve onderdelen */
 :root{
   --bg:#f5f7fb;--bg2:#eaf0f7;--surface:#ffffff;
   --fg:#14243a;--sub:#596a80;--muted:#7b899d;--line:#dce4ee;
@@ -314,6 +314,33 @@ footer{background:#0d2748;border-top:1px solid #16385f}
 @media(max-width:900px){.pill{font-size:.76rem;padding-left:11px;padding-right:11px}.client-grid{gap:.8rem}}
 @media(max-width:700px){.client-grid{grid-template-columns:1fr}.contact-card{grid-template-columns:1fr;gap:1.6rem}.contact-form{grid-template-columns:1fr}.contact-field.full,.contact-actions{grid-column:auto}.client-card{padding:1.3rem}}
 @media(prefers-reduced-motion:reduce){.client-card{transition:none}}
+ 
+/* Hero animation: keep the orb and particle wordmark in proportion on ultrawide screens. */
+.orb-bg{width:min(118vw,1120px);height:min(118vw,1120px);top:47%;opacity:.42}
+.hero-content{width:min(100%,1160px);padding-inline:1rem}
+.hero-name-wrap{width:min(92vw,1040px);height:clamp(128px,16vw,196px)}
+@media(min-width:1440px){
+  .orb-bg{width:min(64vw,1080px);height:min(64vw,1080px);top:46%;opacity:.34}
+  #hero{padding-inline:clamp(3rem,8vw,10rem)}
+  .hero-name-wrap{width:min(82vw,1100px)}
+}
+@media(min-width:2200px){
+  .orb-bg{width:980px;height:980px;top:45%}
+  .hero-name-wrap{width:1040px}
+  .hero-sub{max-width:620px}
+}
+@media(max-width:700px){
+  .orb-bg{width:122vw;height:122vw;top:43%;opacity:.28}
+  .hero-name-wrap{width:min(94vw,720px);height:clamp(118px,29vw,160px)}
+}
+/* Less gloss, more attention to the actual projects and text. */
+.section-title{letter-spacing:-.035em;font-weight:700}
+.mhv-card{box-shadow:0 12px 34px rgba(21,47,82,.08)}
+.client-card{border-radius:14px;box-shadow:none}
+.client-card:hover{box-shadow:0 8px 20px rgba(20,46,80,.06);transform:translateY(-2px)}
+.contact-card{border-radius:16px;box-shadow:none}
+.service,.work-card{box-shadow:none}
+.dw-shell{box-shadow:none}
 </style>
 </head>
 <script>
@@ -367,12 +394,12 @@ footer{background:#0d2748;border-top:1px solid #16385f}
 <section id="hero">
   <div class="orb-bg" id="orbBg"></div>
   <div class="hero-content">
-    <p class="hero-tag reveal">M&amp;M Mossel · Meppel</p>
-    <div class="hero-name-wrap reveal-scale d1" id="heroNameWrap" aria-label="M&amp;M Mossel">
+    <p class="hero-tag reveal">adminmossel · Meppel</p>
+    <div class="hero-name-wrap reveal-scale d1" id="heroNameWrap" aria-label="adminmossel">
       <canvas class="hero-name-canvas" id="heroNameCanvas" aria-hidden="true"></canvas>
-      <span class="hero-name-sr">M&amp;M Mossel</span>
+      <span class="hero-name-sr">adminmossel</span>
     </div>
-    <p class="hero-sub reveal d2"><strong data-nl="Ik bouw dingen die ik zelf graag gebruik." data-en="I build things I enjoy using myself.">Ik bouw dingen die ik zelf graag gebruik.</strong><br><span data-nl="Webapps, websites en tools — soms voor iemand anders, soms omdat iets gewoon beter kan." data-en="Web apps, websites and tools — sometimes for someone else, sometimes because something can simply work better.">Webapps, websites en tools — soms voor iemand anders, soms omdat iets gewoon beter kan.</span></p>
+    <p class="hero-sub reveal d2"><strong data-nl="Ik maak websites, webapps en kleine tools." data-en="I make websites, web apps and small tools.">Ik maak websites, webapps en kleine tools.</strong><br><span data-nl="Soms in opdracht, soms omdat ik zelf iets mis. Alles begint met een idee en een hoop uitproberen." data-en="Sometimes for clients, sometimes because I want something that doesn’t exist yet. It usually starts with an idea and a lot of trying things out.">Soms in opdracht, soms omdat ik zelf iets mis. Alles begint met een idee en een hoop uitproberen.</span></p>
     <div class="hero-actions reveal d3">
       <a class="spec-btn" href="#spotlight" id="ctaPrimary">
         <span class="spec-btn__fx" aria-hidden="true"></span>
@@ -403,11 +430,11 @@ footer{background:#0d2748;border-top:1px solid #16385f}
         <button class="lang-btn" data-lang="en" type="button">EN</button>
       </div>
     </div>
-    <p class="about-text" data-nl="Hoi, ik ben T.M. — achter M&amp;M Mossel en de projecten op deze site. Ik bouw zelf websites, webapps en tools, meestal omdat ik iets tegenkom dat handiger kan. Ik werk vanuit Meppel en ben graag betrokken bij alle details: van het eerste idee tot het moment waarop iets prettig werkt." data-en="Hi, I am T.M. — the person behind M&amp;M Mossel and the projects on this site. I build websites, web apps and tools myself, usually after spotting something that could work better. I work from Meppel and like being involved in the details, from the first idea to the finished experience.">Hoi, ik ben T.M. — ik bouw dit soort dingen onder de naam adminmossel. Ik ben Nederlands, en probeer zo min mogelijk AI te gebruiken in wat ik maak.</p>
+    <p class="about-text" data-nl="Hoi, ik ben T.M. Op GitHub gebruik ik de naam adminmossel. Ik bouw zelf websites, webapps en tools vanuit Meppel. Meestal begin ik met iets dat ik zelf nodig heb, of met een vraag van iemand anders. Daarna probeer ik het stap voor stap goed te krijgen." data-en="Hi, I’m T.M. On GitHub I go by adminmossel. I build websites, web apps and tools from Meppel in the Netherlands. Most projects start with something I need myself or a question from someone else. Then I work through it step by step.">Hoi, ik ben T.M. — ik bouw dit soort dingen onder de naam adminmossel. Ik ben Nederlands, en probeer zo min mogelijk AI te gebruiken in wat ik maak.</p>
     <div class="about-chips">
       <span class="chip">🇳🇱 <span data-nl="Nederlands" data-en="Dutch">Nederlands</span></span>
       <span class="chip">🛠️ <span data-nl="Zelf gebouwd" data-en="Built by hand">Zelf gebouwd</span></span>
-      <span class="chip">💻 <span data-nl="M&amp;M Mossel · adminmossel" data-en="M&amp;M Mossel · adminmossel">M&amp;M Mossel · adminmossel</span></span>
+      <span class="chip">💻 <span data-nl="GitHub: adminmossel" data-en="GitHub: adminmossel">adminmossel · adminmossel</span></span>
       <span class="chip">📍 <span data-nl="Meppel, Nederland" data-en="Meppel, The Netherlands">Meppel, Nederland</span></span>
     </div>
     <p class="about-welcome" data-nl="Leuk dat je hier bent!" data-en="Glad you're here!">Leuk dat je hier bent!</p>
@@ -419,7 +446,7 @@ footer{background:#0d2748;border-top:1px solid #16385f}
   <div class="section-head">
     <p class="section-eyebrow reveal" data-nl="Opdrachtgevers &amp; samenwerkingen" data-en="Clients &amp; collaborations">Opdrachtgevers &amp; samenwerkingen</p>
     <h2 class="section-title blur-text" data-blur-text="Werk voor *anderen*" data-blur-text-nl="Werk voor *anderen*" data-blur-text-en="Work with *others*"></h2>
-    <p class="section-body reveal d2" data-nl="Naast eigen projecten bouw ik ook dingen samen met organisaties en mensen uit de praktijk." data-en="Alongside my own projects, I also build things with organisations and people doing the work every day.">Naast eigen projecten bouw ik ook dingen samen met organisaties en mensen uit de praktijk.</p>
+    <p class="section-body reveal d2" data-nl="Een paar websites en apps die ik voor anderen heb gemaakt." data-en="A few websites and apps I have made for other people and organisations.">Naast eigen projecten bouw ik ook dingen samen met organisaties en mensen uit de praktijk.</p>
   </div>
   <div class="client-grid">
     <article class="client-card reveal">
@@ -506,7 +533,7 @@ footer{background:#0d2748;border-top:1px solid #16385f}
   <div class="section-head">
     <p class="section-eyebrow reveal" data-nl="Eigen project" data-en="Independent project">Eigen project</p>
     <h2 class="section-title blur-text" data-blur-text="Ook voor *teams*" data-blur-text-nl="Ook voor *teams*" data-blur-text-en="Tools for *teams*"></h2>
-    <p class="section-body reveal d2" data-nl="Company Work is een project van M&amp;M Mossel. Het bouwt verder op de rooster- en communicatiefuncties uit MHVwork, maar is opgezet voor teams met medewerkers en vrijwilligers." data-en="Company Work is a project by M&amp;M Mossel. It builds on the scheduling and communication ideas from MHVwork, adapted for teams with employees and volunteers.">Company Work is een project van M&amp;M Mossel. Het bouwt verder op de rooster- en communicatiefuncties uit MHVwork, maar is opgezet voor teams met medewerkers en vrijwilligers.</p>
+    <p class="section-body reveal d2" data-nl="Company Work is een apart project dat voortkomt uit MHVwork. Het is bedoeld voor teams die hun roosters, berichten en uitbetalingen op één plek willen regelen." data-en="Company Work is a separate project that grew out of MHVwork. It is for teams that want to manage schedules, messages and payments in one place.">Company Work is een project van adminmossel. Het bouwt verder op de rooster- en communicatiefuncties uit MHVwork, maar is opgezet voor teams met medewerkers en vrijwilligers.</p>
   </div>
   <div class="mhv-card companywork-card reveal-scale d1">
     <div class="mhv-card__overlay"></div>
@@ -613,12 +640,12 @@ footer{background:#0d2748;border-top:1px solid #16385f}
 <section id="contact">
   <div class="section-head">
     <p class="section-eyebrow reveal" data-nl="Contact" data-en="Contact">Contact</p>
-    <h2 class="section-title blur-text" data-blur-text="Even *overleggen?*" data-blur-text-nl="Even *overleggen?*" data-blur-text-en="Have a *question?*"></h2>
-    <p class="section-body reveal d2" data-nl="Heb je een idee, een vraag of wil je iets laten maken? Stuur me gerust een bericht." data-en="Have an idea, a question or something you'd like to have made? Feel free to send me a message.">Heb je een idee, een vraag of wil je iets laten maken? Stuur me gerust een bericht.</p>
+    <h2 class="section-title blur-text" data-blur-text="Contact" data-blur-text-nl="Contact" data-blur-text-en="Contact"></h2>
+    <p class="section-body reveal d2" data-nl="Vraag over een project, een idee voor iets nieuws of gewoon even contact? Mail me of stuur een bericht via het formulier." data-en="A question about a project, an idea for something new or just getting in touch? Email me or use the form.">Heb je een idee, een vraag of wil je iets laten maken? Stuur me gerust een bericht.</p>
   </div>
   <div class="contact-card reveal-scale d1">
     <div class="contact-copy">
-      <p data-nl="Geen ingewikkeld traject nodig om te beginnen. Een korte uitleg van wat je zoekt is genoeg." data-en="No complicated process needed to get started. A short note about what you're looking for is enough.">Geen ingewikkeld traject nodig om te beginnen. Een korte uitleg van wat je zoekt is genoeg.</p>
+      <p data-nl="Vertel kort waar je aan denkt. Ik lees het zelf en kom erop terug." data-en="Tell me a little about what you have in mind. I read every message and will get back to you.">Geen ingewikkeld traject nodig om te beginnen. Een korte uitleg van wat je zoekt is genoeg.</p>
       <a class="contact-email" href="mailto:h.mhvwork@gmail.com">h.mhvwork@gmail.com</a>
     </div>
     <form class="contact-form" id="portfolioContactForm">
@@ -634,7 +661,7 @@ footer{background:#0d2748;border-top:1px solid #16385f}
 <!-- FOOTER -->
 <footer>
   <div class="footer-metaballs" id="footerMetaballs"></div>
-  <div class="foot-name">M&amp;M Mossel <span style="font-weight:400;opacity:.7">· adminmossel</span></div>
+  <div class="foot-name">adminmossel <span style="font-weight:400;opacity:.7">· adminmossel</span></div>
   <div class="foot-links">
     <a class="foot-link" href="https://github.com/adminmossel" target="_blank" rel="noopener">GitHub</a>
     <a class="foot-link" href="https://adminmossel.github.io/1-van-de-8/" target="_blank" rel="noopener">1 van de 8</a>
@@ -987,7 +1014,7 @@ function ParticleHero(wrap, canvas, text, opts){
 
 var heroWrap = document.getElementById('heroNameWrap');
 var heroCanvas = document.getElementById('heroNameCanvas');
-if(heroWrap && heroCanvas){ ParticleHero(heroWrap, heroCanvas, 'M&M Mossel', {color:'#17314f',highlight:'#3778bd',particleSize:2.2}); }
+if(heroWrap && heroCanvas){ ParticleHero(heroWrap, heroCanvas, 'adminmossel', {color:'#17314f',highlight:'#3778bd',particleSize:2.2}); }
 
 /* ---------------------------------------------------------
    2) ORB — ambient WebGL glow behind the hero (ported from ogl)
@@ -1916,8 +1943,8 @@ fetch('https://api.github.com/users/adminmossel/repos?sort=updated&per_page=50')
       emailjs.init({publicKey:emailConfig.publicKey});
       await emailjs.send(emailConfig.service,emailConfig.template,{
         to_email:emailConfig.to,
-        to_name:'M&M Mossel',
-        title:'Nieuw bericht via M&M Mossel'+(subject ? ': '+subject : ''),
+        to_name:'adminmossel',
+        title:'Bericht via adminmossel'+(subject ? ': '+subject : ''),
         body:body
       });
       form.innerHTML = '<p class="contact-status" role="status">'+
