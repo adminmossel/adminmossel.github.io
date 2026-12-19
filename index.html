@@ -474,6 +474,183 @@ footer{background:#0d2748;border-top:1px solid #16385f}
 }
 @media(prefers-reduced-motion:reduce){.site-brand{transition:none}.site-brand:hover{transform:none}}
 
+
+/* Mobile refinement — spacing, readability and touch-first controls. Desktop remains unchanged. */
+@media(max-width:640px){
+  html{scroll-padding-top:5.25rem;-webkit-text-size-adjust:100%}
+  body{font-size:15px}
+  section{width:100%;max-width:1120px;padding:4.65rem 1.05rem}
+  .section-head{margin-bottom:1.75rem}
+  .section-eyebrow{font-size:.62rem;letter-spacing:.15em;margin-bottom:.75rem}
+  .section-title{font-size:clamp(1.95rem,8.5vw,2.65rem);line-height:1.06;letter-spacing:-.05em;margin-bottom:.85rem;overflow-wrap:break-word}
+  .section-body{font-size:.97rem;line-height:1.65}
+
+  /* Keep the brand and controls apart, even on narrow phones. */
+  .site-brand{top:max(.75rem,env(safe-area-inset-top));left:.8rem;height:42px;gap:.42rem;padding:4px 10px 4px 5px;font-size:.7rem}
+  .site-brand img{width:32px;height:32px;border-radius:9px}
+  .pill-nav-container{top:max(.75rem,env(safe-area-inset-top));left:auto;right:.8rem;transform:none}
+  .pill-mobile-btn{width:42px;height:42px;border-radius:14px;gap:5px}
+  .pill-hamburger-line{width:17px}
+  .theme-switch{top:max(.75rem,env(safe-area-inset-top));right:4.15rem;width:42px;height:42px;border-radius:14px}
+  .pill-mobile-menu{top:4.15rem;left:.8rem;right:.8rem;padding:5px;border-radius:18px}
+  .pill-mobile-list{gap:3px}
+  .pill-mobile-link{min-height:46px;display:flex;align-items:center;padding:.8rem 1rem;font-size:.9rem}
+  .theme-switch-icon{font-size:1.3rem}
+
+  /* A calmer hero with a clearer headline and easy-to-tap actions. */
+  #hero{width:100%;max-width:none;min-height:100svh;padding:7rem 1rem 4.6rem}
+  .hero-tag{font-size:.61rem;letter-spacing:.16em;margin-bottom:1rem}
+  .hero-tag::before,.hero-tag::after{flex-basis:18px}
+  .hero-name-wrap{width:min(100%,560px);height:clamp(112px,28vw,150px);margin-bottom:.75rem}
+  .hero-sub{max-width:34ch;font-size:clamp(1rem,4.4vw,1.15rem);line-height:1.65;margin:0 auto 1.7rem}
+  .hero-actions{width:min(100%,340px);flex-direction:column;align-items:stretch;gap:.75rem}
+  .hero-actions .spec-btn{width:100%;min-height:48px;justify-content:center}
+  .hero-actions .hero-cta2{min-height:42px;justify-content:center}
+  .hero-scroll-hint{bottom:1.3rem;font-size:.55rem}
+  .orb-bg{width:118vw;height:118vw;top:44%;opacity:.22}
+
+  /* About and collaborations. */
+  #about{padding-top:4.5rem}
+  .about-body{width:100%}
+  .about-top{display:grid;grid-template-columns:58px minmax(0,1fr) auto;align-items:center;gap:.7rem;margin-bottom:1.2rem}
+  .about-avatar{width:58px;height:58px;flex:0 0 58px}
+  .about-name{font-size:.94rem}
+  .about-handle{font-size:.68rem}
+  .lang-toggle{padding:2px}
+  .lang-btn{padding:.42rem .55rem;font-size:.62rem}
+  .about-text{font-size:.96rem;line-height:1.72;margin-bottom:1.25rem}
+  .about-chips{gap:.42rem;margin-bottom:1.55rem}
+  .about-chips .chip{font-size:.69rem;padding:.42rem .68rem}
+  .about-welcome{font-size:1.08rem;padding-left:1.25rem}
+  #clients{padding-top:4.4rem;padding-bottom:4rem}
+  .client-grid{grid-template-columns:minmax(0,1fr);gap:.75rem}
+  .client-card{padding:1.1rem 1rem;gap:.75rem;border-radius:16px}
+  .client-card-top{gap:.75rem;min-height:52px}
+  .client-logo{width:48px;height:48px;border-radius:10px}
+  .client-logo--wide{width:70px;height:48px}
+  .client-wordmark{font-size:1rem;letter-spacing:-.025em}
+  .client-meta{font-size:.57rem}
+  .client-card p{font-size:.86rem;line-height:1.6}
+  .client-link{min-height:40px;align-items:center}
+
+  /* Company Work stays the visual focus; MHVwork becomes a compact case study. */
+  #companywork{padding-top:4.5rem;padding-bottom:4.7rem}
+  .mhv-card{border-radius:19px}
+  .companywork-card .mhv-card__content{padding:1.35rem}
+  .companywork-card .companywork-logo{width:58px;height:58px;padding:6px;border-radius:14px}
+  .companywork-card .mhv-header{gap:.85rem;margin-bottom:1rem}
+  .companywork-card .mhv-title{font-size:clamp(1.9rem,8vw,2.35rem)}
+  .companywork-card .mhv-tag{font-size:.8rem;line-height:1.45}
+  .companywork-card .mhv-desc{font-size:.9rem;line-height:1.65;margin-bottom:1.2rem}
+  .companywork-highlights{grid-template-columns:1fr;gap:.5rem;margin-bottom:1.3rem}
+  .companywork-highlight{display:grid;grid-template-columns:30px minmax(0,1fr);column-gap:.7rem;align-items:center;padding:.68rem .78rem;border-radius:12px}
+  .companywork-highlight-icon{grid-row:span 2;width:28px;height:28px;margin:0;font-size:.9rem}
+  .companywork-highlight-title{font-size:.82rem;margin-bottom:.12rem}
+  .companywork-highlight p{grid-column:2;font-size:.72rem;line-height:1.4}
+  .companywork-actions{display:flex;flex-direction:column;align-items:stretch;gap:.55rem}
+  .companywork-actions .spec-btn{width:100%;min-height:48px;justify-content:center}
+  .companywork-actions .hero-cta2{min-height:42px;justify-content:center}
+  #mhv{margin-top:1rem;scroll-margin-top:5.25rem}
+  .mhv-mini-card{border-radius:17px}
+  .mhv-mini-card .mhv-card__content{padding:1.05rem}
+  .mhv-mini-layout{grid-template-columns:1fr;gap:1rem}
+  .mhv-mini-eyebrow{font-size:.57rem;letter-spacing:.08em;line-height:1.5;margin-bottom:.65rem}
+  .mhv-mini-header{display:flex;align-items:center;gap:.7rem;margin-bottom:.75rem}
+  .mhv-mini-card .mhv-logo{width:42px;height:42px;flex:0 0 42px;border-radius:10px}
+  .mhv-mini-title{font-size:1.25rem}
+  .mhv-mini-card .mhv-tag{font-size:.72rem;line-height:1.4}
+  .mhv-mini-live{font-size:.52rem;margin-left:auto}
+  .mhv-mini-desc{font-size:.82rem;line-height:1.6}
+  .mhv-mini-tags{gap:.38rem;margin-top:.8rem}
+  .mhv-mini-tags span{font-size:.64rem;padding:.32rem .55rem}
+  .mhv-mini-side{justify-content:stretch}
+  .mhv-mini-actions{width:100%;display:flex;flex-direction:column;align-items:stretch;gap:.35rem}
+  .mhv-mini-actions .spec-btn{width:100%;min-height:46px;justify-content:center}
+  .mhv-mini-actions .hero-cta2{min-height:40px;justify-content:center}
+  .mhv-more{margin-top:1rem;padding-top:.85rem}
+  .mhv-more summary{min-height:44px;font-size:.75rem;line-height:1.35}
+  .mhv-more .mhv-features{grid-template-columns:1fr;gap:1px}
+  .mhv-more .mhv-feature{padding:.85rem .8rem}
+  .mhv-more .mhv-feature-title{font-size:.82rem}
+  .mhv-more .mhv-feature-desc{font-size:.72rem;line-height:1.5}
+
+  /* Other featured work and the project wall. */
+  #imdb,#spotlight,#toolbox,#contact{padding-top:4.5rem;padding-bottom:4.5rem}
+  #imdb .mhv-card__content{padding:1.25rem}
+  #imdb .mhv-title{font-size:1.55rem}
+  #imdb .mhv-tag{font-size:.75rem;line-height:1.45}
+  #imdb .mhv-desc{font-size:.88rem;line-height:1.65;margin-bottom:1.25rem}
+  #imdb .mhv-features{grid-template-columns:1fr;gap:1px}
+  #imdb .mhv-feature{padding:.9rem .85rem}
+  #imdb .mhv-actions{display:flex;flex-direction:column;align-items:stretch;gap:.4rem}
+  #imdb .mhv-actions .spec-btn{min-height:46px;justify-content:center}
+  #imdb .mhv-actions .hero-cta2{min-height:40px;justify-content:center}
+  .dw-shell{height:clamp(300px,48svh,410px);min-height:300px;border-radius:18px}
+  .dw-col{width:152px}
+  .dw-tile{height:140px}
+  .dw-caption{align-items:stretch;flex-direction:column;gap:.8rem;margin-top:1rem}
+  .dw-caption p{font-size:.65rem;line-height:1.5}
+  .dw-caption .spec-btn{width:100%;min-height:46px;justify-content:center}
+  .stats-inner{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;gap:.35rem;padding:2rem .8rem}
+  .stat{min-width:0}
+  .stat-num{font-size:clamp(1.8rem,8vw,2.35rem)}
+  .stat-label{font-size:.62rem;line-height:1.35;letter-spacing:0}
+  #toolbox{padding-top:4rem;padding-bottom:4rem}
+  .toolbox-cubes{width:58%;right:-24%;top:20%;opacity:.16}
+  .chip-row{gap:.42rem}
+  .chip-row .chip{font-size:.71rem;padding:.43rem .68rem}
+
+  /* Repository grid and contact form: no tiny controls or sideways overflow. */
+  #all-repos section{padding:0 1.05rem 4rem}
+  .repos-header{gap:.6rem;align-items:baseline;flex-wrap:wrap}
+  #grid{grid-template-columns:minmax(0,1fr);gap:.7rem}
+  .repo-card{min-width:0;padding:1rem;border-radius:14px}
+  .repo-card *{overflow-wrap:anywhere}
+  #loading{padding:2.5rem 1rem;font-size:.65rem}
+  #contact{padding-bottom:4rem}
+  .contact-card{grid-template-columns:minmax(0,1fr);gap:1.1rem;padding:1.1rem;border-radius:18px}
+  .contact-copy{font-size:.88rem;line-height:1.6}
+  .contact-email{min-height:40px;display:inline-flex;align-items:center}
+  .contact-form{grid-template-columns:minmax(0,1fr);gap:.8rem}
+  .contact-field,.contact-field.full{grid-column:1}
+  .contact-field label{font-size:.72rem}
+  .contact-field input,.contact-field textarea{min-height:48px;padding:.8rem .85rem;font-size:16px;border-radius:11px}
+  .contact-field textarea{min-height:112px}
+  .contact-actions{grid-column:1;display:flex;flex-direction:column;align-items:stretch;gap:.55rem}
+  .contact-actions .spec-btn{width:100%;min-height:48px;justify-content:center}
+  .contact-status{font-size:.72rem;line-height:1.5;text-align:center}
+
+  footer{padding:3.2rem 1rem calc(2.4rem + env(safe-area-inset-bottom))}
+  .foot-links{gap:.65rem 1rem;margin-bottom:1.1rem}
+  .foot-link{font-size:.76rem;min-height:34px;display:inline-flex;align-items:center}
+  .foot-copy{font-size:.55rem;line-height:1.6;letter-spacing:.03em}
+  .foot-name{font-size:1.08rem}
+}
+
+@media(max-width:390px){
+  .site-brand{font-size:.66rem;gap:.35rem;padding-right:8px}
+  .site-brand img{width:30px;height:30px}
+  .theme-switch{right:4rem;width:40px;height:40px}
+  .pill-mobile-btn{width:40px;height:40px}
+  .pill-nav-container{right:.75rem}
+  .about-top{grid-template-columns:52px minmax(0,1fr) auto;gap:.55rem}
+  .about-avatar{width:52px;height:52px;flex-basis:52px}
+  .lang-btn{padding:.4rem .45rem}
+  .section-title{font-size:clamp(1.85rem,8.8vw,2.3rem)}
+  .companywork-card .mhv-card__content{padding:1.1rem}
+  .companywork-card .companywork-logo{width:52px;height:52px}
+  .mhv-mini-card .mhv-card__content{padding:.9rem}
+  .stat-label{font-size:.58rem}
+}
+
+@media(hover:none) and (pointer:coarse){
+  .client-card:hover,.chip:hover,.site-brand:hover{transform:none}
+  .client-card:hover{box-shadow:none}
+  .chip:hover{background:var(--surface);color:var(--sub)}
+  .repo-card:hover{transform:none}
+  .pill-mobile-link,.client-link,.foot-link,.mhv-more summary{ -webkit-tap-highlight-color:transparent }
+}
+
 </style>
 </head>
 <script>
