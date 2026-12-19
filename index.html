@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" data-theme="light">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -7,7 +7,8 @@
 <meta name="description" content="Portfolio van adminmossel uit Meppel: websites, webapps, browsertools en eigen projecten.">
 <meta property="og:title" content="adminmossel — persoonlijk portfolio">
 <meta property="og:description" content="Webapps, websites, tools en eigen projecten, gebouwd door adminmossel in Meppel.">
-<meta name="theme-color" content="#000000">
+<meta name="theme-color" content="#f5f7fb">
+<script>(function(){try{var mode=localStorage.getItem("adminmossel-theme");if(mode==="dark"||mode==="light")document.documentElement.dataset.theme=mode;}catch(e){}})();</script>
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="shortcut icon" href="/favicon.svg" type="image/svg+xml">
 <style>
@@ -343,6 +344,64 @@ footer{background:#0d2748;border-top:1px solid #16385f}
 .contact-card{border-radius:16px;box-shadow:none}
 .service,.work-card{box-shadow:none}
 .dw-shell{box-shadow:none}
+
+/* Personal theme control: light remains the default; dark is a complete alternate palette. */
+.theme-switch{position:fixed;top:1.1rem;right:1.2rem;z-index:510;width:44px;height:44px;display:grid;place-items:center;border:1px solid rgba(22,48,82,.12);border-radius:50%;background:rgba(255,255,255,.9);color:#1b3d64;box-shadow:0 8px 22px rgba(22,48,82,.11);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);cursor:pointer;font:inherit;transition:transform .18s ease,background .2s ease,border-color .2s ease}
+.theme-switch:hover{transform:translateY(-2px)}
+.theme-switch:focus-visible{outline:3px solid rgba(var(--accent-rgb),.35);outline-offset:3px}
+.theme-switch-icon{font-size:1.45rem;line-height:1}
+.client-logo--wide{width:88px;height:58px;object-fit:contain;padding:2px;border-radius:9px;background:#fff;flex:0 0 auto}
+.about-avatar{width:72px;height:72px;flex:0 0 72px;overflow:hidden;border-radius:50%;padding:0;background:transparent;border:2px solid rgba(var(--accent-rgb),.22);box-shadow:0 5px 16px rgba(20,46,80,.12)}
+.about-avatar img{display:block;width:100%;height:100%;object-fit:cover;border-radius:50%}
+:root[data-theme="light"]{color-scheme:light}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#0b1018;--bg2:#101a27;--surface:#152131;
+  --fg:#edf3fb;--sub:#b6c3d2;--muted:#8798ad;--line:#29394d;
+  --accent:#78adf1;--accent-rgb:120,173,241;
+  --accent2:#85c9e6;--accent2-rgb:133,201,230;
+  --gold:#dfbd78;--gold-rgb:223,189,120;
+}
+:root[data-theme="dark"] body{background:var(--bg);color:var(--fg)}
+:root[data-theme="dark"] #hero{background:linear-gradient(180deg,#0b1018 0%,#111d2b 100%)}
+:root[data-theme="dark"] #hero::after{background:radial-gradient(ellipse at 50% 100%,rgba(0,0,0,.62) 0%,transparent 60%)}
+:root[data-theme="dark"] .orb-bg{opacity:.30;filter:saturate(.95)}
+:root[data-theme="dark"] .pill-nav{--base:var(--accent);--pill-bg:rgba(255,255,255,.06);--hover-text:#fff;--pill-text:#c1cedd}
+:root[data-theme="dark"] .pill-nav-items{background:rgba(14,22,33,.82);border-color:rgba(255,255,255,.09);box-shadow:0 12px 32px rgba(0,0,0,.3)}
+:root[data-theme="dark"] .pill-mobile-btn{background:rgba(14,22,33,.9);border-color:var(--line);box-shadow:0 8px 22px rgba(0,0,0,.25)}
+:root[data-theme="dark"] .pill-hamburger-line{background:var(--fg)}
+:root[data-theme="dark"] .pill-mobile-menu{background:rgba(14,22,33,.97);border-color:var(--line);box-shadow:0 20px 50px rgba(0,0,0,.4)}
+:root[data-theme="dark"] .pill-mobile-link{color:var(--fg)}
+:root[data-theme="dark"] .pill-mobile-link:hover{background:rgba(255,255,255,.07)}
+:root[data-theme="dark"] .theme-switch{background:rgba(16,26,39,.92);border-color:rgba(255,255,255,.12);color:var(--fg);box-shadow:0 8px 22px rgba(0,0,0,.3)}
+:root[data-theme="dark"] .about-avatar{border-color:rgba(133,201,230,.38);box-shadow:0 5px 18px rgba(0,0,0,.35)}
+:root[data-theme="dark"] .client-card{background:var(--surface);border-color:var(--line);box-shadow:none}
+:root[data-theme="dark"] .client-card:hover{border-color:#49617c;box-shadow:0 14px 28px rgba(0,0,0,.22)}
+:root[data-theme="dark"] .client-wordmark{color:var(--fg)}
+:root[data-theme="dark"] .client-meta{color:var(--muted)}
+:root[data-theme="dark"] .client-card p{color:var(--sub)}
+:root[data-theme="dark"] .client-logo{background:#f5f7fa}
+:root[data-theme="dark"] .contact-card{background:var(--surface);border-color:var(--line);box-shadow:0 18px 48px rgba(0,0,0,.22)}
+:root[data-theme="dark"] .contact-copy{color:var(--sub)}
+:root[data-theme="dark"] .contact-field label{color:#c3d0df}
+:root[data-theme="dark"] .contact-field input,:root[data-theme="dark"] .contact-field textarea{background:#0d1622;border-color:#34465d;color:var(--fg)}
+:root[data-theme="dark"] .contact-field input:focus,:root[data-theme="dark"] .contact-field textarea:focus{border-color:var(--accent2);box-shadow:0 0 0 3px rgba(var(--accent2-rgb),.15)}
+:root[data-theme="dark"] .contact-status{color:#8ed4ad}
+:root[data-theme="dark"] .stats{background:var(--surface);border-color:var(--line)}
+:root[data-theme="dark"] .chip{background:#182638;border-color:var(--line);color:#c3d0df}
+:root[data-theme="dark"] .chip:hover{background:#20334a;color:#fff}
+:root[data-theme="dark"] #all-repos{background:var(--bg)}
+:root[data-theme="dark"] .repo-card{background:var(--surface);border-color:var(--line)}
+:root[data-theme="dark"] .repo-card:hover{background:#1b2b3f}
+:root[data-theme="dark"] footer{background:#080d14;border-top-color:#1d2b3d}
+:root[data-theme="dark"] .foot-name{color:var(--fg)}
+:root[data-theme="dark"] .foot-link{color:var(--sub)}
+:root[data-theme="dark"] .foot-link:hover{color:#fff}
+:root[data-theme="dark"] .foot-copy{color:#8495a9}
+:root[data-theme="dark"] .dw-shell{border-color:#27394f;box-shadow:0 24px 60px rgba(0,0,0,.28)}
+@media(max-width:640px){.theme-switch{top:1.1rem;right:1rem}}
+@media(prefers-reduced-motion:reduce){.theme-switch{transition:none}.theme-switch:hover{transform:none}}
+
 </style>
 </head>
 <script>
@@ -392,6 +451,8 @@ footer{background:#0d2748;border-top:1px solid #16385f}
   </ul>
 </div>
 
+<button class="theme-switch" id="themeSwitch" type="button" aria-label="Schakel naar donkere weergave" aria-pressed="false" title="Schakel naar donkere weergave"><span class="theme-switch-icon" aria-hidden="true">☾</span></button>
+
 <!-- HERO -->
 <section id="hero">
   <div class="orb-bg" id="orbBg"></div>
@@ -422,7 +483,7 @@ footer{background:#0d2748;border-top:1px solid #16385f}
   </div>
   <div class="about-body reveal-scale d1">
     <div class="about-top">
-      <div class="about-avatar">am</div>
+      <div class="about-avatar"><img src="/assets/adminmossel-profile.webp" alt="Foto van adminmossel" width="72" height="72" loading="lazy" decoding="async"></div>
       <div class="about-meta">
         <div class="about-name">adminmossel</div>
         <div class="about-handle">Meppel, Nederland</div>
@@ -461,6 +522,7 @@ footer{background:#0d2748;border-top:1px solid #16385f}
     </article>
     <article class="client-card reveal d1">
       <div class="client-card-top">
+        <img class="client-logo client-logo--wide" src="https://www.christine-tenkate.nl/image/upload/images/header_fotos/topbanner_kleuren4.jpg" alt="Beeldmerk van Christine ten Kate" loading="lazy" decoding="async">
         <div class="client-wordmark">Christine ten Kate</div>
       </div>
       <div class="client-meta" data-nl="Website · eigen CMS" data-en="Website · custom CMS">Website · eigen CMS</div>
@@ -1964,6 +2026,38 @@ fetch('https://api.github.com/users/adminmossel/repos?sort=updated&per_page=50')
 })();
 
 })();
+
+/* Small, persistent light/dark switch. */
+(function initThemeSwitch(){
+  var root=document.documentElement;
+  var button=document.getElementById('themeSwitch');
+  if(!button) return;
+  function updateLabel(){
+    var dark=root.dataset.theme==='dark';
+    var en=root.lang==='en';
+    var label=dark
+      ? (en?'Switch to light mode':'Schakel naar lichte weergave')
+      : (en?'Switch to dark mode':'Schakel naar donkere weergave');
+    button.setAttribute('aria-label',label);
+    button.setAttribute('title',label);
+    button.setAttribute('aria-pressed',String(dark));
+    var icon=button.querySelector('.theme-switch-icon');
+    if(icon) icon.textContent=dark?'☀':'☾';
+  }
+  function applyTheme(theme,save){
+    root.dataset.theme=theme;
+    var meta=document.querySelector('meta[name="theme-color"]');
+    if(meta) meta.content=theme==='dark'?'#0b1018':'#f5f7fb';
+    if(save){try{localStorage.setItem('adminmossel-theme',theme);}catch(e){}}
+    updateLabel();
+  }
+  button.addEventListener('click',function(){
+    applyTheme(root.dataset.theme==='dark'?'light':'dark',true);
+  });
+  applyTheme(root.dataset.theme==='dark'?'dark':'light',false);
+  new MutationObserver(updateLabel).observe(root,{attributes:true,attributeFilter:['lang']});
+})();
+
 </script>
 </body>
 </html>
