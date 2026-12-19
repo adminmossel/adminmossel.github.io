@@ -7,8 +7,20 @@
 <meta name="description" content="Portfolio van adminmossel uit Meppel: websites, webapps, browsertools en eigen projecten.">
 <meta property="og:title" content="adminmossel — persoonlijk portfolio">
 <meta property="og:description" content="Webapps, websites, tools en eigen projecten, gebouwd door adminmossel in Meppel.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://adminmossel.github.io/">
+<meta property="og:image" content="https://adminmossel.github.io/social-preview.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="adminmossel — persoonlijk portfolio voor websites, webapps en tools">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="adminmossel — portfolio">
+<meta name="twitter:description" content="Websites, webapps en kleine tools uit Meppel.">
+<meta name="twitter:image" content="https://adminmossel.github.io/social-preview.png">
+<link rel="canonical" href="https://adminmossel.github.io/">
 <meta name="theme-color" content="#f5f7fb">
-<script>(function(){try{var mode=localStorage.getItem("adminmossel-theme");if(mode==="dark"||mode==="light")document.documentElement.dataset.theme=mode;}catch(e){}})();</script>
+<script>(function(){var r=document.documentElement,m=null;try{m=localStorage.getItem("adminmossel-theme");}catch(e){}var d=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;r.dataset.theme=m==="dark"?"dark":m==="light"?"light":(d?"dark":"light");})();</script>
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="shortcut icon" href="/favicon.svg" type="image/svg+xml">
 <style>
@@ -776,6 +788,101 @@ footer{background:#0d2748;border-top:1px solid #16385f}
  .hero-mark-wrap{width:220px;height:210px}
 }
 
+/* Subtle micro-interactions. */
+a,button,.client-card,.repo-card,.chip,.companywork-highlight,.mhv-mini-card{-webkit-tap-highlight-color:transparent}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--accent2);outline-offset:3px}
+.spec-btn{transition:transform .18s cubic-bezier(.2,.8,.2,1),box-shadow .22s ease,background .2s ease}
+.spec-btn:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(var(--accent-rgb),.2)}
+.spec-btn:active{transform:translateY(0) scale(.985)}
+.hero-cta2,.client-link,.foot-link{transition:color .18s ease,opacity .18s ease,transform .18s ease}
+.hero-cta2:hover,.client-link:hover{transform:translateX(2px)}
+.client-card,.repo-card,.companywork-highlight{transition:transform .22s ease,border-color .22s ease,background .22s ease,box-shadow .22s ease}
+.companywork-highlight:hover{transform:translateY(-2px);border-color:rgba(138,200,232,.4);background:rgba(255,255,255,.1)}
+.mhv-more summary::before{transition:transform .2s ease,background .2s ease}
+.mhv-more[open] summary::before{transform:rotate(180deg);background:rgba(var(--accent-rgb),.08)}
+.site-brand img{transition:transform .22s ease}
+.site-brand:hover img{transform:rotate(-5deg) scale(1.04)}
+.theme-switch,.pill-mobile-btn{transition:transform .18s ease,background .2s ease,border-color .2s ease}
+.theme-switch:active,.pill-mobile-btn:active{transform:scale(.94)}
+:root[data-theme="dark"] .companywork-highlight:hover{background:rgba(138,200,232,.09);border-color:rgba(138,200,232,.35)}
+:root[data-theme="dark"] .spec-btn{box-shadow:0 8px 24px rgba(0,0,0,.24)}
+:root[data-theme="dark"] .spec-btn:hover{box-shadow:0 12px 28px rgba(0,0,0,.34)}
+@media(hover:none) and (pointer:coarse){.spec-btn:hover,.hero-cta2:hover,.client-link:hover,.companywork-highlight:hover,.site-brand:hover img{transform:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal,.reveal-scale,.blur-word{opacity:1;filter:none;transform:none}}
+/* Consistent dark-mode palette and readable surfaces. */
+:root[data-theme="dark"]{--bg:#090f18;--bg2:#101b29;--surface:#152334;--fg:#f0f5fb;--sub:#c0ccda;--muted:#91a2b7;--line:#2c3d52;--accent:#4b91d2;--accent-rgb:75,145,210;--accent2:#91d1ec;--accent2-rgb:145,209,236;--gold:#e5c985;--gold-rgb:229,201,133;color-scheme:dark}
+:root[data-theme="dark"] body{background:var(--bg);color:var(--fg)}
+:root[data-theme="dark"] #hero{background:radial-gradient(ellipse at 50% 34%,#14263b 0%,#0b1420 52%,#090f18 100%)}
+:root[data-theme="dark"] #hero::after{background:linear-gradient(180deg,rgba(9,15,24,.02),rgba(9,15,24,.45))}
+:root[data-theme="dark"] .hero-tag,:root[data-theme="dark"] .section-eyebrow{color:var(--accent2)}
+:root[data-theme="dark"] .hero-sub,:root[data-theme="dark"] .section-body,:root[data-theme="dark"] .about-text{color:var(--sub)}
+:root[data-theme="dark"] .hero-sub strong,:root[data-theme="dark"] .hero-brand-name,:root[data-theme="dark"] .section-title,:root[data-theme="dark"] .about-name,:root[data-theme="dark"] .about-welcome{color:var(--fg)}
+:root[data-theme="dark"] .about-handle{color:var(--muted)}
+:root[data-theme="dark"] .lang-toggle{background:#101b29;border-color:var(--line)}
+:root[data-theme="dark"] .lang-btn{color:#bdcada}
+:root[data-theme="dark"] .lang-btn.is-active{background:#245d96;color:#fff}
+:root[data-theme="dark"] .chip{background:#15263a;border-color:#334a63;color:#cfdae6}
+:root[data-theme="dark"] .chip:hover{background:#20364f;color:#fff}
+:root[data-theme="dark"] .client-card{background:#132131;border-color:#2e4056;color:var(--fg);box-shadow:0 12px 28px rgba(0,0,0,.2)}
+:root[data-theme="dark"] .client-card:hover{background:#192b40;border-color:#48627f;box-shadow:0 16px 34px rgba(0,0,0,.28)}
+:root[data-theme="dark"] .client-wordmark{color:#f0f5fb}
+:root[data-theme="dark"] .client-meta{color:#a7b6c8}
+:root[data-theme="dark"] .client-card p{color:#c3cfdd}
+:root[data-theme="dark"] .client-link{color:#91d1ec}
+:root[data-theme="dark"] .client-logo{background:#f5f7fa}
+:root[data-theme="dark"] .mhv-card{border-color:#31465f;box-shadow:0 18px 48px rgba(0,0,0,.32)}
+:root[data-theme="dark"] .companywork-card{background:radial-gradient(ellipse at 88% 0%,rgba(75,145,210,.22),transparent 48%),linear-gradient(135deg,#10243b,#0a1421)}
+:root[data-theme="dark"] .mhv-mini-card{background:#132131;border-color:#30445b;box-shadow:0 12px 30px rgba(0,0,0,.28)}
+:root[data-theme="dark"] .mhv-mini-title{color:#f0f5fb}
+:root[data-theme="dark"] .mhv-mini-desc{color:#c0cedd}
+:root[data-theme="dark"] .mhv-mini-tags span{background:#0d1926;border-color:#344b63;color:#c5d3e2}
+:root[data-theme="dark"] .mhv-more{border-color:#31465d}
+:root[data-theme="dark"] .mhv-more summary{color:#91d1ec}
+:root[data-theme="dark"] .mhv-more summary::before{border-color:#526b85}
+:root[data-theme="dark"] .mhv-more .mhv-features{background:#192b3f;border-color:#40546c}
+:root[data-theme="dark"] .mhv-more .mhv-feature{background:#132235}
+:root[data-theme="dark"] .mhv-more .mhv-feature-title,:root[data-theme="dark"] .mhv-feature-title{color:#f2f6fb}
+:root[data-theme="dark"] .mhv-more .mhv-feature-desc,:root[data-theme="dark"] .mhv-feature-desc{color:#c3cfdd}
+:root[data-theme="dark"] #imdb .mhv-card{border-color:#51472b}
+:root[data-theme="dark"] .dw-shell{background:radial-gradient(ellipse at 50% 0%,rgba(75,145,210,.18),transparent 62%),linear-gradient(180deg,#101f30,#080f18);border-color:#2c4056}
+:root[data-theme="dark"] .dw-empty,:root[data-theme="dark"] .dw-caption p{color:#aebdd0}
+:root[data-theme="dark"] .stats{background:#121f2e;border-color:#2d4056}
+:root[data-theme="dark"] .stat-label{color:#bdcada}
+:root[data-theme="dark"] .stat-num{background:linear-gradient(135deg,#f1f6fc,#a2bad4);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+:root[data-theme="dark"] #toolbox{background:transparent}
+:root[data-theme="dark"] .toolbox-cubes{opacity:.17}
+:root[data-theme="dark"] #all-repos{background:#0b1420}
+:root[data-theme="dark"] #all-repos section{background:transparent}
+:root[data-theme="dark"] #grid{background:#2b3e55;border-color:#2b3e55}
+:root[data-theme="dark"] .repo-card{background:#132234;color:var(--fg)}
+:root[data-theme="dark"] .repo-card:hover{background:#1b3047}
+:root[data-theme="dark"] .repo-name{color:#f2f6fb}
+:root[data-theme="dark"] .repo-desc{color:#c2cedb}
+:root[data-theme="dark"] .repo-meta{color:#9eafc3}
+:root[data-theme="dark"] .repo-arrow{color:#91d1ec}
+:root[data-theme="dark"] .live-badge{background:rgba(145,209,236,.1);border-color:rgba(145,209,236,.34);color:#ade4f7}
+:root[data-theme="dark"] .contact-card{background:#132131;border-color:#31465d;box-shadow:0 18px 50px rgba(0,0,0,.32)}
+:root[data-theme="dark"] .contact-copy{color:#c1cedc}
+:root[data-theme="dark"] .contact-email{color:#a2def3}
+:root[data-theme="dark"] .contact-field label{color:#d7e1ed}
+:root[data-theme="dark"] .contact-field input,:root[data-theme="dark"] .contact-field textarea{background:#0b1521;border-color:#40556d;color:#f2f6fb}
+:root[data-theme="dark"] .contact-field input::placeholder,:root[data-theme="dark"] .contact-field textarea::placeholder{color:#92a4b9}
+:root[data-theme="dark"] .contact-status{color:#a7e1ba}
+:root[data-theme="dark"] footer{background:#080e16;border-color:#26394d}
+:root[data-theme="dark"] .foot-name{color:#f0f5fb}
+:root[data-theme="dark"] .foot-link{color:#c2cedc}
+:root[data-theme="dark"] .foot-link:hover{color:#fff}
+:root[data-theme="dark"] .foot-copy{color:#96a8bd}
+:root[data-theme="dark"] .site-brand{background:rgba(18,31,47,.96);border-color:#34475e;color:#f0f5fb;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+:root[data-theme="dark"] .theme-switch{background:rgba(18,31,47,.96);border-color:#34475e;color:#e5d19b;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+:root[data-theme="dark"] .pill-nav-items{background:rgba(13,23,36,.94);border-color:#2c4056;box-shadow:0 12px 32px rgba(0,0,0,.42)}
+:root[data-theme="dark"] .pill-nav{--pill-text:#dbe5ef;--pill-bg:rgba(255,255,255,.05);--hover-text:#07111d}
+:root[data-theme="dark"] .pill-mobile-btn{background:rgba(18,31,47,.96);border-color:#34475e}
+:root[data-theme="dark"] .pill-mobile-link{color:#eff5fb}
+:root[data-theme="dark"] .pill-mobile-menu{background:rgba(14,25,39,.98);border-color:#34475e}
+:root[data-theme="dark"] .companywork-highlight{background:rgba(255,255,255,.055);border-color:rgba(255,255,255,.14)}
+:root[data-theme="dark"] .companywork-highlight p{color:#c7d4e1}
+:root[data-theme="dark"] ::selection{background:#2b6ea9;color:#fff}
 </style>
 </head>
 <script>
@@ -1147,6 +1254,16 @@ footer{background:#0d2748;border-top:1px solid #16385f}
 "use strict";
 var reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+function makeVisibleLoop(element, callback){
+  var rafId=null, visible=!('IntersectionObserver' in window), pageVisible=!document.hidden, drawn=false;
+  function cancel(){if(rafId!==null){cancelAnimationFrame(rafId);rafId=null;}}
+  function schedule(force){if(!visible||!pageVisible||rafId!==null||(reducedMotion&&drawn&&!force))return;rafId=requestAnimationFrame(run);}
+  function run(now){rafId=null;if(!visible||!pageVisible)return;callback(now);drawn=true;if(!reducedMotion)schedule(false);}
+  var observer=null;
+  if('IntersectionObserver' in window){observer=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.target!==element)return;visible=e.isIntersecting;if(visible)schedule(false);else cancel();});},{rootMargin:'120px 0px',threshold:0});observer.observe(element);}
+  document.addEventListener('visibilitychange',function(){pageVisible=!document.hidden;if(pageVisible)schedule(false);else cancel();});
+  return {start:function(){drawn=false;schedule(true);},stop:function(){cancel();if(observer)observer.disconnect();}};
+}
 /* ---------------------------------------------------------
    ABOUT — NL/EN language toggle
 --------------------------------------------------------- */
@@ -1304,7 +1421,7 @@ document.querySelectorAll('.blur-text[data-blur-text]').forEach(initBlurText);
 --------------------------------------------------------- */
 function ParticleHero(wrap, canvas, text, opts){
   var ctx = canvas.getContext('2d');
-  var particles = [], animationFrame = null, buildId = 0, gathering = false, gatherStart = 0;
+  var particles = [], buildId = 0, gathering = false, gatherStart = 0;
   var width = 0, height = 0, dpr = 1, weight = 800;
   var cfg = Object.assign({
     color:'#a1a1a6', highlight:'#34aadc', particleSize:2.1, density:4, scatter:200,
@@ -1378,10 +1495,10 @@ function ParticleHero(wrap, canvas, text, opts){
     });
     ctx.globalAlpha=1;
     if(gathering && complete) gathering=false;
-    animationFrame = requestAnimationFrame(render);
   }
 
-  function ensureLoop(){ if(animationFrame===null) animationFrame = requestAnimationFrame(render); }
+  var particleLoop=makeVisibleLoop(wrap,render);
+  function ensureLoop(){ particleLoop.start(); }
 
   function sample(){
     var myBuild = ++buildId;
@@ -1422,17 +1539,17 @@ function ParticleHero(wrap, canvas, text, opts){
     var desc = Math.ceil(metrics.actualBoundingBoxDescent||resolvedSize*.22);
     var pad = Math.max(10, Math.ceil(resolvedSize*.08));
     var tw = Math.max(1,left+right), th = Math.max(1,asc+desc);
-    var dotRadius = cfg.mark ? Math.max(7,resolvedSize*.075) : 0;
+    var dotRadius = cfg.mark ? Math.max(6,resolvedSize*.075) : 0;
     var dotGap = cfg.mark ? Math.max(5,resolvedSize*.055) : 0;
-    var markTop = cfg.mark ? dotRadius*2+dotGap : 0;
-    off.width = tw+pad*2; off.height = th+pad*2+markTop;
+    var dotRight = cfg.mark ? dotRadius*2+dotGap : 0;
+    off.width = tw+pad*2+dotRight; off.height = th+pad*2;
     octx.clearRect(0,0,off.width,off.height);
     octx.font = font; octx.textAlign='left'; octx.textBaseline='alphabetic'; octx.fillStyle='#fff';
-    var baseline = pad+markTop+asc;
+    var baseline = pad+asc;
     octx.fillText(text, pad-left, baseline);
     if(cfg.mark){
       octx.beginPath();
-      octx.arc(off.width/2,pad+dotRadius,dotRadius,0,Math.PI*2);
+      octx.arc(pad+tw+dotGap+dotRadius,pad+asc*.43,dotRadius,0,Math.PI*2);
       octx.fillStyle=cfg.dotColor||'#35c46a';
       octx.fill();
     }
@@ -1490,7 +1607,7 @@ function ParticleHero(wrap, canvas, text, opts){
     pointer.x = e.clientX-rect.left; pointer.y = e.clientY-rect.top; pointer.active=true;
   });
   canvas.addEventListener('pointerleave', function(){ pointer.active=false; });
-  wrap.addEventListener('click', function(){ startGather(true); });
+  wrap.addEventListener('click', function(){ startGather(true); ensureLoop(); });
 
   if(cfg.glow && !reducedMotion){ canvas.style.filter = cfg.mark ? 'drop-shadow(0 0 10px rgba(53,196,106,.18))' : 'drop-shadow(0 0 5px rgba(52,170,220,.5))'; }
 
@@ -1500,7 +1617,7 @@ function ParticleHero(wrap, canvas, text, opts){
 
 var heroWrap = document.getElementById('heroNameWrap');
 var heroCanvas = document.getElementById('heroNameCanvas');
-if(heroWrap && heroCanvas){ ParticleHero(heroWrap, heroCanvas, 'A', {mark:true,color:'#17314f',highlight:'#3778bd',dotColor:'#35c46a',particleSize:2.45,density:3.2,scatter:112,idleDrift:.34,pointerRepel:40,repelRadius:116}); }
+if(heroWrap && heroCanvas){ ParticleHero(heroWrap, heroCanvas, 'a', {mark:true,color:'#17314f',highlight:'#3778bd',dotColor:'#35c46a',particleSize:2.45,density:3.2,scatter:112,idleDrift:.34,pointerRepel:40,repelRadius:116}); }
 
 /* ---------------------------------------------------------
    2) ORB — ambient WebGL glow behind the hero (ported from ogl)
@@ -1621,11 +1738,11 @@ function OrbFX(container, opts){
     var uvX=((x-cx)/size)*2.0, uvY=((y-cy)/size)*2.0;
     targetHover = Math.sqrt(uvX*uvX+uvY*uvY) < 0.8 ? 1 : 0;
   }
-  window.addEventListener('pointermove', onMove);
+  container.addEventListener('pointermove', onMove);
+  container.addEventListener('pointerleave', function(){ targetHover=0; });
 
   var lastTime=0, currentRot=0, hoverVal=0;
   function update(t){
-    requestAnimationFrame(update);
     var dt = (t-lastTime)*0.001; lastTime=t;
     gl.uniform1f(U.iTime, t*0.001);
     gl.uniform1f(U.hue, cfg.hue);
@@ -1639,7 +1756,7 @@ function OrbFX(container, opts){
     gl.clear(gl.COLOR_BUFFER_BIT);
     gl.drawArrays(gl.TRIANGLES,0,3);
   }
-  requestAnimationFrame(update);
+  makeVisibleLoop(container,update).start();
 }
 var orbBg = document.getElementById('orbBg');
 if(orbBg){ OrbFX(orbBg, {hue:-42, hoverIntensity:.22, backgroundColor:'#f5f7fb'}); }
@@ -1752,9 +1869,7 @@ function BalatroFX(canvas, opts){
   canvas.closest('.mhv-card').addEventListener('pointermove', onMove);
 
   function update(t){
-    requestAnimationFrame(update);
-    if(reducedMotion) return;
-    gl.uniform1f(U.iTime, t*0.001);
+    gl.uniform1f(U.iTime, reducedMotion?0:t*0.001);
     gl.uniform1f(U.uSpinRotation, cfg.spinRotation);
     gl.uniform1f(U.uSpinSpeed, cfg.spinSpeed);
     gl.uniform2f(U.uOffset, cfg.offset[0], cfg.offset[1]);
@@ -1770,7 +1885,7 @@ function BalatroFX(canvas, opts){
     gl.uniform2f(U.uMouse, mouse[0], mouse[1]);
     gl.drawArrays(gl.TRIANGLES,0,3);
   }
-  requestAnimationFrame(update);
+  makeVisibleLoop(canvas,update).start();
 }
 var balatroCanvas = document.getElementById('balatroCanvas');
 if(balatroCanvas){ BalatroFX(balatroCanvas, {}); }
@@ -1872,12 +1987,11 @@ function attachSpecular(btn, opts){
     var t = Math.max(0, 1-dist/PROXIMITY);
     proximityT = t*t*(3-2*t);
   }
-  window.addEventListener('pointermove', onPointerMove);
+  btn.addEventListener('pointermove', onPointerMove);
+  btn.addEventListener('pointerleave',function(){pointerAngle=null;proximityT=0;});
 
   var angle=2.4, idleAngle=2.4, bright=0, last=performance.now();
   function update(now){
-    requestAnimationFrame(update);
-    if(reducedMotion){ return; }
     var dt = Math.min((now-last)/1000,.05); last = now;
     idleAngle += speed*dt;
     var steer = pointerAngle!=null;
@@ -1899,9 +2013,9 @@ function attachSpecular(btn, opts){
     gl.clear(gl.COLOR_BUFFER_BIT);
     gl.drawArrays(gl.TRIANGLES, 0, 3);
   }
-  requestAnimationFrame(update);
+  makeVisibleLoop(btn,update).start();
 }
-document.querySelectorAll('.spec-btn').forEach(function(b){ attachSpecular(b, {lineColor:[52/255,170/255,220/255]}); });
+document.querySelectorAll('.hero-actions .spec-btn, .companywork-actions .spec-btn, #contactSubmit').forEach(function(b){ attachSpecular(b, {lineColor:[52/255,170/255,220/255]}); });
 
 /* ---------------------------------------------------------
    4) GRADUAL BLUR — soft edge fades between sections
@@ -1947,7 +2061,7 @@ function DriftWall(wallEl, planeEl){
   var cols = [], colEls = [], trackEls = [], offsets = [], velocities = [];
   var hoveredCol = -1;
   var pointer = {x:0,y:0}, pointerDamped = {x:0,y:0};
-  var last = null, raf = null;
+  var last = null;
   var tileH = 176, gap = 18;
   var TILT = 14, TURN = -12, PARALLAX = .55, SPEED = 28, VARIANCE = .5;
 
@@ -2054,15 +2168,9 @@ function DriftWall(wallEl, planeEl){
         trackEls[c].style.transform = 'translate3d(0,'+(-next)+'px,0)';
       }
     }
-    raf = requestAnimationFrame(tick);
   }
-
-  this.setItems = function(items){
-    build(items);
-    var emptyEl = document.getElementById('dwEmpty');
-    if(emptyEl) emptyEl.style.display='none';
-    if(raf===null) raf = requestAnimationFrame(tick);
-  };
+  var wallLoop=makeVisibleLoop(wallEl,tick);
+  this.setItems = function(items){build(items);var emptyEl=document.getElementById('dwEmpty');if(emptyEl)emptyEl.style.display='none';wallLoop.start();};
 }
 
 /* ---------------------------------------------------------
@@ -2166,9 +2274,7 @@ function MetaBallsFX(container, opts){
 
   var start=performance.now();
   function update(t){
-    requestAnimationFrame(update);
-    if(reducedMotion) return;
-    var elapsed=(t-start)*0.001;
+    var elapsed=(reducedMotion?0:(t-start)*0.001);
     for(var i=0;i<ballCount;i++){
       var p=ballParams[i];
       var dt=elapsed*cfg.speed*p.dtFactor;
@@ -2198,7 +2304,7 @@ function MetaBallsFX(container, opts){
     gl.clear(gl.COLOR_BUFFER_BIT);
     gl.drawArrays(gl.TRIANGLES,0,3);
   }
-  requestAnimationFrame(update);
+  makeVisibleLoop(container,update).start();
 }
 var footerMetaballs = document.getElementById('footerMetaballs');
 if(footerMetaballs){ MetaBallsFX(footerMetaballs, {}); }
@@ -2257,22 +2363,15 @@ function CubesFX(mount, opts){
     cubes.forEach(function(cube){ gsap.to(cube, {duration:.6, rotateX:0, rotateY:0, ease:'power3.out'}); });
   });
 
-  if(!reducedMotion){
-    var simPos={x:Math.random()*cfg.gridSize, y:Math.random()*cfg.gridSize};
-    var simTgt={x:Math.random()*cfg.gridSize, y:Math.random()*cfg.gridSize};
-    var speed=.015;
-    (function loop(){
-      if(!userActive){
-        simPos.x += (simTgt.x-simPos.x)*speed;
-        simPos.y += (simTgt.y-simPos.y)*speed;
-        tiltAt(simPos.y, simPos.x);
-        if(Math.hypot(simPos.x-simTgt.x, simPos.y-simTgt.y)<0.1){
-          simTgt = {x:Math.random()*cfg.gridSize, y:Math.random()*cfg.gridSize};
-        }
-      }
-      requestAnimationFrame(loop);
-    })();
+  var simPos={x:Math.random()*cfg.gridSize,y:Math.random()*cfg.gridSize};
+  var simTgt={x:Math.random()*cfg.gridSize,y:Math.random()*cfg.gridSize},speed=.015;
+  function idleFrame(){
+    if(reducedMotion||userActive)return;
+    simPos.x+=(simTgt.x-simPos.x)*speed;simPos.y+=(simTgt.y-simPos.y)*speed;
+    tiltAt(simPos.y,simPos.x);
+    if(Math.hypot(simPos.x-simTgt.x,simPos.y-simTgt.y)<.1)simTgt={x:Math.random()*cfg.gridSize,y:Math.random()*cfg.gridSize};
   }
+  makeVisibleLoop(mount,idleFrame).start();
 }
 var toolboxCubes = document.getElementById('toolboxCubes');
 if(toolboxCubes){ CubesFX(toolboxCubes, {}); }
@@ -2451,33 +2550,25 @@ fetch('https://api.github.com/users/adminmossel/repos?sort=updated&per_page=50')
 
 /* Small, persistent light/dark switch. */
 (function initThemeSwitch(){
-  var root=document.documentElement;
-  var button=document.getElementById('themeSwitch');
-  if(!button) return;
-  function updateLabel(){
-    var dark=root.dataset.theme==='dark';
-    var en=root.lang==='en';
-    var label=dark
-      ? (en?'Switch to light mode':'Schakel naar lichte weergave')
-      : (en?'Switch to dark mode':'Schakel naar donkere weergave');
-    button.setAttribute('aria-label',label);
-    button.setAttribute('title',label);
-    button.setAttribute('aria-pressed',String(dark));
-    var icon=button.querySelector('.theme-switch-icon');
-    if(icon) icon.textContent=dark?'☀':'☾';
+  var root=document.documentElement,button=document.getElementById('themeSwitch');if(!button)return;
+  var query=window.matchMedia?window.matchMedia('(prefers-color-scheme: dark)'):null,mode='system';
+  try{var saved=localStorage.getItem('adminmossel-theme');if(saved==='dark'||saved==='light'||saved==='system')mode=saved;}catch(e){}
+  function current(){return mode==='system'?(query&&query.matches?'dark':'light'):mode;}
+  function label(){
+    var en=root.lang==='en',dark=root.dataset.theme==='dark';
+    var labels={system:en?'Theme: follow system · click for dark':'Thema: volg systeem · klik voor donker',dark:en?'Dark theme · click for light':'Donkere modus · klik voor licht',light:en?'Light theme · click for automatic':'Lichte modus · klik voor automatisch'};
+    button.setAttribute('aria-label',labels[mode]);button.setAttribute('title',labels[mode]);button.setAttribute('aria-pressed',String(dark));button.dataset.mode=mode;
+    var icon=button.querySelector('.theme-switch-icon');if(icon)icon.textContent=mode==='system'?'◐':mode==='dark'?'☀':'☾';
   }
-  function applyTheme(theme,save){
-    root.dataset.theme=theme;
-    var meta=document.querySelector('meta[name="theme-color"]');
-    if(meta) meta.content=theme==='dark'?'#0b1018':'#f5f7fb';
-    if(save){try{localStorage.setItem('adminmossel-theme',theme);}catch(e){}}
-    updateLabel();
+  function apply(save){
+    var theme=current();root.dataset.theme=theme;
+    var meta=document.querySelector('meta[name="theme-color"]');if(meta)meta.content=theme==='dark'?'#0b1018':'#f5f7fb';
+    if(save){try{localStorage.setItem('adminmossel-theme',mode);}catch(e){}}
+    label();
   }
-  button.addEventListener('click',function(){
-    applyTheme(root.dataset.theme==='dark'?'light':'dark',true);
-  });
-  applyTheme(root.dataset.theme==='dark'?'dark':'light',false);
-  new MutationObserver(updateLabel).observe(root,{attributes:true,attributeFilter:['lang']});
+  button.addEventListener('click',function(){mode=mode==='system'?'dark':mode==='dark'?'light':'system';apply(true);});
+  if(query){var systemChange=function(){if(mode==='system')apply(false);};if(query.addEventListener)query.addEventListener('change',systemChange);else if(query.addListener)query.addListener(systemChange);}
+  apply(false);new MutationObserver(label).observe(root,{attributes:true,attributeFilter:['lang']});
 })();
 
 </script>
