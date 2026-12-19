@@ -402,6 +402,78 @@ footer{background:#0d2748;border-top:1px solid #16385f}
 @media(max-width:640px){.theme-switch{top:1.1rem;right:1rem}}
 @media(prefers-reduced-motion:reduce){.theme-switch{transition:none}.theme-switch:hover{transform:none}}
 
+
+/* adminmossel brand mark — reuse the browser icon as part of the site identity. */
+.site-brand{position:fixed;top:1.1rem;left:1.2rem;z-index:520;display:inline-flex;align-items:center;gap:.55rem;height:44px;padding:4px 13px 4px 5px;border:1px solid rgba(22,48,82,.10);border-radius:999px;background:rgba(255,255,255,.88);color:#183655;text-decoration:none;font-size:.78rem;font-weight:700;letter-spacing:-.02em;box-shadow:0 10px 26px rgba(22,48,82,.10);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);transition:transform .18s ease,background .2s ease}
+.site-brand:hover{transform:translateY(-2px)}
+.site-brand img{display:block;width:34px;height:34px;flex:0 0 auto;border-radius:10px}
+:root[data-theme="dark"] .site-brand{background:rgba(16,26,39,.92);border-color:rgba(255,255,255,.12);color:var(--fg);box-shadow:0 10px 26px rgba(0,0,0,.28)}
+.foot-name{display:inline-flex;align-items:center;justify-content:center;gap:.55rem}
+.foot-name img{display:block;width:25px;height:25px;border-radius:7px}
+
+/* A clearer hierarchy: Company Work is the main product, MHVwork is the compact real-world example. */
+#companywork{padding-top:6rem;padding-bottom:6rem}
+#mhv{scroll-margin-top:6.5rem;padding:0;margin-top:1.5rem}
+.companywork-card .mhv-card__content{padding:clamp(2.6rem,6vw,5rem)}
+.companywork-card .companywork-logo{width:82px;height:82px;border-radius:19px;padding:8px}
+.companywork-card .mhv-title{font-size:clamp(2.4rem,5vw,3.3rem)}
+.companywork-card .mhv-desc{max-width:760px;font-size:1.08rem;margin-bottom:2rem}
+.companywork-highlights{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem;margin:0 0 2.1rem}
+.companywork-highlight{padding:1.05rem 1.1rem;border:1px solid rgba(255,255,255,.13);border-radius:15px;background:rgba(255,255,255,.075);min-width:0}
+.companywork-highlight-icon{display:inline-flex;width:30px;height:30px;align-items:center;justify-content:center;border-radius:9px;background:rgba(255,255,255,.12);color:#fff;font-size:1.05rem;margin-bottom:.65rem}
+.companywork-highlight-title{font-size:.9rem;font-weight:700;color:#fff;margin-bottom:.25rem}
+.companywork-highlight p{font-size:.78rem;line-height:1.55;color:#d0dbe8;font-weight:350}
+.companywork-actions{margin-top:.25rem}
+
+/* Compact MHVwork panel. The detailed feature list stays available on demand. */
+.mhv-mini-card{background:var(--surface);border-color:var(--line);border-radius:22px;box-shadow:0 10px 28px rgba(22,48,82,.055);isolation:isolate}
+.mhv-mini-card .mhv-card__bg{opacity:.055;mix-blend-mode:screen;pointer-events:none}
+.mhv-mini-card .mhv-card__content{padding:clamp(1.35rem,3vw,2rem)}
+.mhv-mini-layout{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(190px,.55fr);align-items:center;gap:1.5rem}
+.mhv-mini-eyebrow{font-family:var(--mono);font-size:.64rem;letter-spacing:.11em;text-transform:uppercase;color:var(--accent2);margin-bottom:.8rem}
+.mhv-mini-header{gap:.9rem;margin:0 0 .85rem}
+.mhv-mini-card .mhv-logo{width:48px;height:48px;border-radius:12px;box-shadow:none}
+.mhv-mini-title{font-size:1.45rem;font-weight:750;letter-spacing:-.03em;color:var(--fg);line-height:1.1}
+.mhv-mini-card .mhv-tag{font-size:.8rem;color:var(--sub);margin-top:.25rem}
+.mhv-mini-live{margin-left:auto;white-space:nowrap}
+.mhv-mini-desc{max-width:700px;color:var(--sub);font-size:.89rem;line-height:1.65}
+.mhv-mini-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+.mhv-mini-tags span{padding:.34rem .65rem;border:1px solid var(--line);border-radius:999px;color:var(--sub);font-size:.7rem;font-weight:600;background:var(--bg)}
+.mhv-mini-side{display:flex;justify-content:flex-end}
+.mhv-mini-actions{display:flex;flex-direction:column;align-items:flex-start;gap:.8rem}
+.mhv-mini-actions .spec-btn{padding:.66rem 1.1rem;font-size:.82rem;box-shadow:none}
+.mhv-mini-actions .hero-cta2{font-size:.82rem}
+.mhv-more{margin-top:1.4rem;padding-top:1.1rem;border-top:1px solid var(--line)}
+.mhv-more summary{cursor:pointer;list-style:none;color:var(--accent);font-size:.82rem;font-weight:700;display:flex;align-items:center;gap:.55rem;outline-offset:4px}
+.mhv-more summary::-webkit-details-marker{display:none}
+.mhv-more summary::before{content:'+';display:inline-flex;width:22px;height:22px;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:50%;font-size:1rem;line-height:1}
+.mhv-more[open] summary::before{content:'−'}
+.mhv-more .mhv-features{margin:1rem 0 0;background:#263a51;border-color:rgba(255,255,255,.12)}
+.mhv-more .mhv-feature{background:rgba(10,21,34,.78)}
+.mhv-more .mhv-feature-desc{color:#c3d0df}
+:root[data-theme="dark"] .mhv-mini-card{background:var(--surface);border-color:var(--line);box-shadow:0 10px 28px rgba(0,0,0,.18)}
+:root[data-theme="dark"] .mhv-mini-tags span{background:#0d1723;color:var(--sub);border-color:var(--line)}
+:root[data-theme="dark"] .mhv-more{border-top-color:var(--line)}
+@media(max-width:850px){
+  .companywork-highlights{grid-template-columns:1fr;gap:.55rem}
+  .companywork-highlight{display:grid;grid-template-columns:34px 1fr;column-gap:.7rem;align-items:center;padding:.8rem .9rem}
+  .companywork-highlight-icon{grid-row:span 2;margin:0}
+  .companywork-highlight p{grid-column:2}
+  .mhv-mini-layout{grid-template-columns:1fr}
+  .mhv-mini-side{justify-content:flex-start}
+  .mhv-mini-actions{flex-direction:row;align-items:center;flex-wrap:wrap}
+}
+@media(max-width:640px){
+  .site-brand{left:1rem;top:1.1rem;height:42px;padding-right:10px;font-size:.72rem}
+  .site-brand img{width:32px;height:32px}
+  .pill-nav-container{left:auto;right:1rem;transform:none}
+  .theme-switch{right:4.55rem}
+  .companywork-card .mhv-card__content{padding:1.55rem}
+  .companywork-card .companywork-logo{width:64px;height:64px}
+  .mhv-mini-live{font-size:.54rem}
+}
+@media(prefers-reduced-motion:reduce){.site-brand{transition:none}.site-brand:hover{transform:none}}
+
 </style>
 </head>
 <script>
@@ -421,16 +493,19 @@ footer{background:#0d2748;border-top:1px solid #16385f}
 <body>
 
 <!-- PILL NAV -->
+<a class="site-brand" href="#hero" aria-label="adminmossel — naar de start">
+  <img src="/favicon.svg" alt="" width="34" height="34">
+  <span>adminmossel</span>
+</a>
 <div class="pill-nav-container" id="pillNavContainer">
   <nav class="pill-nav" aria-label="Primary">
     <div class="pill-nav-items">
       <ul class="pill-list" id="pillList" role="menubar">
         <li role="none"><a role="menuitem" href="#about" class="pill" data-i="0"><span class="hover-circle" aria-hidden="true"></span><span class="label-stack"><span class="pill-label" data-nl="Over mij" data-en="About">Over mij</span><span class="pill-label-hover" aria-hidden="true" data-nl="Over mij" data-en="About">Over mij</span></span></a></li>
         <li role="none"><a role="menuitem" href="#clients" class="pill" data-i="1"><span class="hover-circle" aria-hidden="true"></span><span class="label-stack"><span class="pill-label" data-nl="Samenwerkingen" data-en="Clients">Samenwerkingen</span><span class="pill-label-hover" aria-hidden="true" data-nl="Samenwerkingen" data-en="Clients">Samenwerkingen</span></span></a></li>
-        <li role="none"><a role="menuitem" href="#mhv" class="pill" data-i="2"><span class="hover-circle" aria-hidden="true"></span><span class="label-stack"><span class="pill-label">MHVwork</span><span class="pill-label-hover" aria-hidden="true">MHVwork</span></span></a></li>
-        <li role="none"><a role="menuitem" href="#companywork" class="pill" data-i="3"><span class="hover-circle" aria-hidden="true"></span><span class="label-stack"><span class="pill-label">Company Work</span><span class="pill-label-hover" aria-hidden="true">Company Work</span></span></a></li>
-        <li role="none"><a role="menuitem" href="#spotlight" class="pill" data-i="4"><span class="hover-circle" aria-hidden="true"></span><span class="label-stack"><span class="pill-label" data-nl="Projecten" data-en="Projects">Projecten</span><span class="pill-label-hover" aria-hidden="true" data-nl="Projecten" data-en="Projects">Projecten</span></span></a></li>
-        <li role="none"><a role="menuitem" href="https://github.com/adminmossel" target="_blank" rel="noopener" class="pill" data-i="5"><span class="hover-circle" aria-hidden="true"></span><span class="label-stack"><span class="pill-label">GitHub ↗</span><span class="pill-label-hover" aria-hidden="true">GitHub ↗</span></span></a></li>
+        <li role="none"><a role="menuitem" href="#companywork" class="pill" data-i="2"><span class="hover-circle" aria-hidden="true"></span><span class="label-stack"><span class="pill-label">Company Work</span><span class="pill-label-hover" aria-hidden="true">Company Work</span></span></a></li>
+        <li role="none"><a role="menuitem" href="#spotlight" class="pill" data-i="3"><span class="hover-circle" aria-hidden="true"></span><span class="label-stack"><span class="pill-label" data-nl="Projecten" data-en="Projects">Projecten</span><span class="pill-label-hover" aria-hidden="true" data-nl="Projecten" data-en="Projects">Projecten</span></span></a></li>
+        <li role="none"><a role="menuitem" href="https://github.com/adminmossel" target="_blank" rel="noopener" class="pill" data-i="4"><span class="hover-circle" aria-hidden="true"></span><span class="label-stack"><span class="pill-label">GitHub ↗</span><span class="pill-label-hover" aria-hidden="true">GitHub ↗</span></span></a></li>
       </ul>
     </div>
   </nav>
@@ -442,7 +517,6 @@ footer{background:#0d2748;border-top:1px solid #16385f}
   <ul class="pill-mobile-list">
     <li><a class="pill-mobile-link" href="#about" data-nl="Over mij" data-en="About">Over mij</a></li>
     <li><a class="pill-mobile-link" href="#clients" data-nl="Samenwerkingen" data-en="Clients">Samenwerkingen</a></li>
-    <li><a class="pill-mobile-link" href="#mhv">MHVwork</a></li>
     <li><a class="pill-mobile-link" href="#companywork">Company Work</a></li>
     <li><a class="pill-mobile-link" href="#imdb" data-nl="IMDb in Netflix" data-en="IMDb on Netflix">IMDb in Netflix</a></li>
     <li><a class="pill-mobile-link" href="#spotlight" data-nl="Projecten" data-en="Projects">Projecten</a></li>
@@ -531,23 +605,64 @@ footer{background:#0d2748;border-top:1px solid #16385f}
     </article>
   </div>
 </section>
-<!-- MHVWORK SPOTLIGHT -->
-<section id="mhv">
+<!-- COMPANY WORK — MAIN PROJECT -->
+<section id="companywork">
   <div class="section-head">
-    <p class="section-eyebrow reveal" data-nl="★ Uitgelicht project" data-en="★ Featured project">★ Uitgelicht project</p>
-    <h2 class="section-title blur-text" data-blur-text="Gebouwd voor de *barhulp*" data-blur-text-nl="Gebouwd voor de *barhulp*" data-blur-text-en="Built for the *canteen team*"></h2>
+    <p class="section-eyebrow reveal" data-nl="Eigen project" data-en="Own project">Eigen project</p>
+    <h2 class="section-title blur-text" data-blur-text="Company Work voor *teams*" data-blur-text-nl="Company Work voor *teams*" data-blur-text-en="Company Work for *teams*"></h2>
+    <p class="section-body reveal d2" data-nl="Company Work brengt planning, berichten en uitbetalingen samen op één plek. Het idee groeide vanuit MHVwork en vormt de basis voor een omgeving die ook door andere teams gebruikt kan worden." data-en="Company Work brings scheduling, messages and payments together in one place. It grew out of MHVwork and is the foundation for a workspace that can also serve other teams.">Company Work brengt planning, berichten en uitbetalingen samen op één plek. Het idee groeide vanuit MHVwork en vormt de basis voor een omgeving die ook door andere teams gebruikt kan worden.</p>
   </div>
-  <div class="mhv-card reveal-scale d1">
-    <canvas class="mhv-card__bg" id="balatroCanvas" aria-hidden="true"></canvas>
+
+  <div class="mhv-card companywork-card reveal-scale d1">
     <div class="mhv-card__overlay"></div>
     <div class="mhv-card__content">
       <div class="mhv-badge-row">
-        <span class="mhv-badge">PWA</span>
-        <span class="mhv-badge">Gratis</span>
-        <span class="mhv-badge alt" id="mhvLiveBadge" style="display:none">● live</span>
+        <span class="mhv-badge" data-nl="Eigen product" data-en="Own product">Eigen product</span>
+        <span class="mhv-badge alt">Company Work</span>
       </div>
       <div class="mhv-header">
-        <div class="mhv-logo">
+        <img class="companywork-logo" src="/assets/company-work-logo.svg" alt="Company Work logo" loading="lazy">
+        <div>
+          <h3 class="mhv-title">Company Work</h3>
+          <p class="mhv-tag" data-nl="Een centrale werkplek voor teams" data-en="One workspace for teams">Een centrale werkplek voor teams</p>
+        </div>
+      </div>
+      <p class="mhv-desc" data-nl="Een praktische omgeving waarin medewerkers hun diensten terugvinden, onderling kunnen ruilen en contact houden met het team. Beheerders houden planning en uitbetalingen bij." data-en="A practical workspace where team members can see their shifts, arrange swaps and stay in touch. Managers keep track of schedules and payments.">Een praktische omgeving waarin medewerkers hun diensten terugvinden, onderling kunnen ruilen en contact houden met het team. Beheerders houden planning en uitbetalingen bij.</p>
+      <div class="companywork-highlights">
+        <div class="companywork-highlight">
+          <span class="companywork-highlight-icon" aria-hidden="true">▦</span>
+          <div class="companywork-highlight-title" data-nl="Planning" data-en="Scheduling">Planning</div>
+          <p data-nl="Diensten en roosters overzichtelijk beheren." data-en="Keep shifts and schedules organised.">Diensten en roosters overzichtelijk beheren.</p>
+        </div>
+        <div class="companywork-highlight">
+          <span class="companywork-highlight-icon" aria-hidden="true">↗</span>
+          <div class="companywork-highlight-title" data-nl="Communicatie" data-en="Communication">Communicatie</div>
+          <p data-nl="Berichten en afstemming op één plek." data-en="Messages and team updates in one place.">Berichten en afstemming op één plek.</p>
+        </div>
+        <div class="companywork-highlight">
+          <span class="companywork-highlight-icon" aria-hidden="true">€</span>
+          <div class="companywork-highlight-title" data-nl="Uitbetalingen" data-en="Payments">Uitbetalingen</div>
+          <p data-nl="Inzicht in uren en uitbetaalde diensten." data-en="A clear view of hours and paid shifts.">Inzicht in uren en uitbetaalde diensten.</p>
+        </div>
+      </div>
+      <div class="mhv-actions companywork-actions">
+        <a class="spec-btn" href="https://adminmossel.github.io/companywork/" target="_blank" rel="noopener">
+          <span class="spec-btn__fx" aria-hidden="true"></span>
+          <span class="spec-btn__label" data-nl="Bekijk Company Work →" data-en="Visit Company Work →">Bekijk Company Work →</span>
+        </a>
+        <a class="hero-cta2" href="https://github.com/adminmossel/Companywork" target="_blank" rel="noopener" data-nl="Bekijk de code ↗" data-en="View the code ↗">Bekijk de code ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="mhv-card mhv-mini-card reveal" id="mhv">
+    <canvas class="mhv-card__bg" id="balatroCanvas" aria-hidden="true"></canvas>
+    <div class="mhv-card__content">
+      <div class="mhv-mini-layout">
+        <div class="mhv-mini-main">
+          <p class="mhv-mini-eyebrow" data-nl="Eerste toepassing · Meppeler Hockey Vereniging" data-en="First implementation · Meppeler Hockey Vereniging">Eerste toepassing · Meppeler Hockey Vereniging</p>
+          <div class="mhv-header mhv-mini-header">
+            <div class="mhv-logo">
           <svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="MHVwork logo">
             <rect width="512" height="512" rx="100" fill="#1A3BB5"/>
             <rect x="110" y="160" width="230" height="230" rx="32" fill="#1A3BB5" stroke="#F5C800" stroke-width="24"/>
@@ -563,13 +678,32 @@ footer{background:#0d2748;border-top:1px solid #16385f}
             <circle cx="340" cy="195" r="8" fill="#ffffff"/>
           </svg>
         </div>
-        <div>
-          <h3 class="mhv-title">MHVwork</h3>
-          <p class="mhv-tag" data-nl="Voor de barhulp van de Meppeler Hockey Vereniging" data-en="For the canteen team at Meppeler Hockey Vereniging">Voor de barhulp van de Meppeler Hockey Vereniging</p>
+            <div>
+              <h3 class="mhv-mini-title">MHVwork</h3>
+              <p class="mhv-tag" data-nl="Voor de vrijwilligers van MHV" data-en="For MHV volunteers">Voor de vrijwilligers van MHV</p>
+            </div>
+            <span class="mhv-badge alt mhv-mini-live" id="mhvLiveBadge" style="display:none">● live</span>
+          </div>
+          <p class="mhv-mini-desc" data-nl="MHVwork is de eerste toepassing van het idee: een webapp waarmee de Meppeler Hockey Vereniging het kantinerooster, dienstwissels en de communicatie regelt." data-en="MHVwork is the first implementation: a web app that helps Meppeler Hockey Vereniging manage the canteen schedule, shift swaps and team communication.">MHVwork is de eerste toepassing van het idee: een webapp waarmee de Meppeler Hockey Vereniging het kantinerooster, dienstwissels en de communicatie regelt.</p>
+          <div class="mhv-mini-tags">
+            <span data-nl="Roosters" data-en="Schedules">Roosters</span>
+            <span data-nl="Dienst ruilen" data-en="Shift swaps">Dienst ruilen</span>
+            <span data-nl="Teamchat" data-en="Team chat">Teamchat</span>
+          </div>
+        </div>
+        <div class="mhv-mini-side">
+          <div class="mhv-mini-actions">
+            <a class="spec-btn" href="https://github.com/adminmossel/mhvwork" target="_blank" rel="noopener" id="mhvOpenBtn">
+              <span class="spec-btn__fx" aria-hidden="true"></span>
+              <span class="spec-btn__label" data-nl="Open MHVwork →" data-en="Open MHVwork →">Open MHVwork →</span>
+            </a>
+            <a class="hero-cta2" href="https://github.com/adminmossel/mhvwork" target="_blank" rel="noopener" id="mhvCodeBtn" data-nl="Bekijk de code ↗" data-en="View the code ↗">Bekijk de code ↗</a>
+          </div>
         </div>
       </div>
-      <p class="mhv-desc" data-nl="Een webapp voor de vrijwilligers van de Meppeler Hockey Vereniging (MHV). Roosters, open diensten, thuiswedstrijden, ruilverzoeken, chat en uitbetalingen komen samen op één plek." data-en="A web app for the volunteers at Meppeler Hockey Vereniging (MHV). Schedules, open shifts, home matches, shift swaps, chat and payments come together in one place.">Een webapp voor de vrijwilligers van de Meppeler Hockey Vereniging (MHV). Roosters, open diensten, thuiswedstrijden, ruilverzoeken, chat en uitbetalingen komen samen op één plek.</p>
-      <div class="mhv-features">
+      <details class="mhv-more">
+        <summary data-nl="Meer over MHVwork en alle functies" data-en="More about MHVwork and all features">Meer over MHVwork en alle functies</summary>
+        <div class="mhv-features">
         <div class="mhv-feature"><span class="mhv-feature-icon">📅</span><div class="mhv-feature-title" data-nl="Roosters" data-en="Schedules">Roosters</div><div class="mhv-feature-desc" data-nl="Diensten aanmaken en toewijzen, bevestigen door medewerkers, overzicht per dag, week of maand — inclusief export naar de agenda." data-en="Create and assign shifts, let team members confirm them, and view the schedule by day, week or month — with calendar export.">Diensten aanmaken en toewijzen, bevestigen door medewerkers, overzicht per dag, week of maand — inclusief export naar de agenda.</div></div>
         <div class="mhv-feature"><span class="mhv-feature-icon">🔄</span><div class="mhv-feature-title" data-nl="Dienst ruilen" data-en="Shift swaps">Dienst ruilen</div><div class="mhv-feature-desc" data-nl="Ruilverzoek via de groepschat, collega's tonen interesse, beheerder keurt goed — de dienst wordt automatisch overgezet." data-en="Request a swap in the group chat, let colleagues respond, and have a manager approve the change.">Ruilverzoek via de groepschat, collega's tonen interesse, beheerder keurt goed — de dienst wordt automatisch overgezet.</div></div>
         <div class="mhv-feature"><span class="mhv-feature-icon">💬</span><div class="mhv-feature-title" data-nl="Groepschat" data-en="Group chat">Groepschat</div><div class="mhv-feature-desc" data-nl="Iedereen in één chat, taggen met @medewerker, @iedereen of @dev, afbeeldingen versturen en uitbetalingen aankondigen." data-en="One shared chat for the team, with mentions, image sharing and payment announcements.">Iedereen in één chat, taggen met @medewerker, @iedereen of @dev, afbeeldingen versturen en uitbetalingen aankondigen.</div></div>
@@ -581,37 +715,7 @@ footer{background:#0d2748;border-top:1px solid #16385f}
         <div class="mhv-feature"><span class="mhv-feature-icon">🏑</span><div class="mhv-feature-title" data-nl="Thuiswedstrijden" data-en="Home matches">Thuiswedstrijden</div><div class="mhv-feature-desc" data-nl="Wedstrijden en teams in het rooster, met import en advies voor de personeelsplanning." data-en="Matches and teams appear in the schedule, with imports and staffing suggestions.">Wedstrijden en teams in het rooster, met import en advies voor de personeelsplanning.</div></div>
         <div class="mhv-feature"><span class="mhv-feature-icon">🙋</span><div class="mhv-feature-title" data-nl="Open diensten" data-en="Open shifts">Open diensten</div><div class="mhv-feature-desc" data-nl="Medewerkers kunnen zich aanmelden voor diensten die nog niet zijn ingevuld." data-en="Team members can sign up for shifts that still need to be filled.">Medewerkers kunnen zich aanmelden voor diensten die nog niet zijn ingevuld.</div></div>
       </div>
-      <div class="mhv-actions">
-        <a class="spec-btn" href="https://github.com/adminmossel/mhvwork" target="_blank" rel="noopener" id="mhvOpenBtn">
-          <span class="spec-btn__fx" aria-hidden="true"></span>
-          <span class="spec-btn__label" data-nl="Open MHVwork →" data-en="Open MHVwork →">Open MHVwork →</span>
-        </a>
-        <a class="hero-cta2" href="https://github.com/adminmossel/mhvwork" target="_blank" rel="noopener" id="mhvCodeBtn">Bekijk de code ↗</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- COMPANY WORK PROJECT -->
-<section id="companywork">
-  <div class="section-head">
-    <p class="section-eyebrow reveal" data-nl="Eigen project" data-en="Independent project">Eigen project</p>
-    <h2 class="section-title blur-text" data-blur-text="Ook voor *teams*" data-blur-text-nl="Ook voor *teams*" data-blur-text-en="Tools for *teams*"></h2>
-    <p class="section-body reveal d2" data-nl="Company Work is een apart project dat voortkomt uit MHVwork. Het is bedoeld voor teams die hun roosters, berichten en uitbetalingen op één plek willen regelen." data-en="Company Work is a separate project that grew out of MHVwork. It is for teams that want to manage schedules, messages and payments in one place.">Company Work is een apart project dat voortkomt uit MHVwork. Het is bedoeld voor teams die hun roosters, berichten en uitbetalingen op één plek willen regelen.</p>
-  </div>
-  <div class="mhv-card companywork-card reveal-scale d1">
-    <div class="mhv-card__overlay"></div>
-    <div class="mhv-card__content">
-      <div class="mhv-badge-row"><span class="mhv-badge" data-nl="Eigen product" data-en="Own project">Eigen product</span><span class="mhv-badge alt">Company Work</span></div>
-      <div class="mhv-header">
-        <img class="companywork-logo" src="/assets/company-work-logo.svg" alt="Company Work logo" loading="lazy">
-        <div><h3 class="mhv-title">Company Work</h3><p class="mhv-tag" data-nl="Rooster, chat en uitbetaling voor teams" data-en="Scheduling, chat and payments for teams">Rooster, chat en uitbetaling voor teams</p></div>
-      </div>
-      <p class="mhv-desc" data-nl="Een praktische omgeving waarin medewerkers hun diensten terugvinden, onderling kunnen ruilen en contact houden met het team. Beheerders houden planning en uitbetalingen bij." data-en="A practical workspace where team members can see their shifts, arrange swaps and stay in touch. Managers keep track of schedules and payments.">Een praktische omgeving waarin medewerkers hun diensten terugvinden, onderling kunnen ruilen en contact houden met het team. Beheerders houden planning en uitbetalingen bij.</p>
-      <div class="mhv-actions">
-        <a class="spec-btn" href="https://adminmossel.github.io/companywork/" target="_blank" rel="noopener"><span class="spec-btn__fx" aria-hidden="true"></span><span class="spec-btn__label" data-nl="Bekijk Company Work →" data-en="Visit Company Work →">Bekijk Company Work →</span></a>
-        <a class="hero-cta2" href="https://github.com/adminmossel/Companywork" target="_blank" rel="noopener" data-nl="Bekijk de code ↗" data-en="View the code ↗">Bekijk de code ↗</a>
-      </div>
+      </details>
     </div>
   </div>
 </section>
@@ -725,7 +829,7 @@ footer{background:#0d2748;border-top:1px solid #16385f}
 <!-- FOOTER -->
 <footer>
   <div class="footer-metaballs" id="footerMetaballs"></div>
-  <div class="foot-name">adminmossel</div>
+  <div class="foot-name"><img src="/favicon.svg" alt="" width="25" height="25"><span>adminmossel</span></div>
   <div class="foot-links">
     <a class="foot-link" href="https://github.com/adminmossel" target="_blank" rel="noopener">GitHub</a>
     <a class="foot-link" href="https://adminmossel.github.io/1-van-de-8/" target="_blank" rel="noopener">1 van de 8</a>
