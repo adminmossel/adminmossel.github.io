@@ -651,6 +651,131 @@ footer{background:#0d2748;border-top:1px solid #16385f}
   .pill-mobile-link,.client-link,.foot-link,.mhv-more summary{ -webkit-tap-highlight-color:transparent }
 }
 
+
+/* Full dark theme pass: consistent surfaces, readable type and accessible contrast. */
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#090f18;
+  --bg2:#0e1926;
+  --surface:#142131;
+  --fg:#eff5fc;
+  --sub:#bcc9d8;
+  --muted:#91a2b7;
+  --line:#29394d;
+  --accent:#286fb5;
+  --accent-rgb:40,111,181;
+  --accent2:#8ac8e8;
+  --accent2-rgb:138,200,232;
+  --gold:#e2c27d;
+  --gold-rgb:226,194,125;
+}
+:root[data-theme="dark"] body{background:var(--bg);color:var(--fg)}
+:root[data-theme="dark"] section{background-color:transparent}
+:root[data-theme="dark"] #hero{background:radial-gradient(ellipse at 50% 35%,#14253a 0%,#0b1420 48%,#090f18 100%)}
+:root[data-theme="dark"] #hero::after{background:linear-gradient(180deg,rgba(9,15,24,.02),rgba(9,15,24,.38))}
+:root[data-theme="dark"] .orb-bg{opacity:.24;filter:saturate(.78)}
+:root[data-theme="dark"] .hero-tag{color:var(--accent2)}
+:root[data-theme="dark"] .hero-sub{color:var(--sub)}
+:root[data-theme="dark"] .hero-sub strong{color:var(--fg)}
+:root[data-theme="dark"] .hero-brand-name{color:var(--fg)}
+:root[data-theme="dark"] .pill-nav-items{background:rgba(13,23,36,.94);border-color:#2a3a4e;box-shadow:0 12px 32px rgba(0,0,0,.4)}
+:root[data-theme="dark"] .pill-nav{--pill-text:#d4dfeb;--pill-bg:rgba(255,255,255,.045);--hover-text:#07111d}
+:root[data-theme="dark"] .pill-mobile-btn{background:rgba(18,31,47,.96);border-color:#34475e;box-shadow:0 8px 22px rgba(0,0,0,.35)}
+:root[data-theme="dark"] .pill-hamburger-line{background:var(--fg)}
+:root[data-theme="dark"] .pill-mobile-menu{background:rgba(14,25,39,.98);border-color:#33465d;box-shadow:0 20px 50px rgba(0,0,0,.55)}
+:root[data-theme="dark"] .pill-mobile-link{color:var(--fg)}
+:root[data-theme="dark"] .pill-mobile-link:hover{background:#1b2b40}
+:root[data-theme="dark"] .site-brand{background:rgba(18,31,47,.96);border-color:#34475e;color:var(--fg);box-shadow:0 8px 24px rgba(0,0,0,.32)}
+:root[data-theme="dark"] .theme-switch{background:rgba(18,31,47,.96);border-color:#34475e;color:#f2d89a;box-shadow:0 8px 24px rgba(0,0,0,.32)}
+:root[data-theme="dark"] .section-title{color:var(--fg)}
+:root[data-theme="dark"] .section-title .blur-word em{color:var(--accent2)}
+:root[data-theme="dark"] .section-eyebrow{color:var(--accent2)}
+:root[data-theme="dark"] .section-body{color:var(--sub)}
+:root[data-theme="dark"] .about-name{color:var(--fg)}
+:root[data-theme="dark"] .about-handle{color:var(--muted)}
+:root[data-theme="dark"] .about-text{color:var(--sub)}
+:root[data-theme="dark"] .about-welcome{color:var(--fg)}
+:root[data-theme="dark"] .about-avatar{border-color:rgba(138,200,232,.48)}
+:root[data-theme="dark"] .lang-toggle{background:#101c2a;border-color:var(--line)}
+:root[data-theme="dark"] .lang-btn{color:#aebdd0}
+:root[data-theme="dark"] .lang-btn.is-active{background:#245d96;color:#fff}
+:root[data-theme="dark"] .chip{background:#152438;border-color:#30445c;color:#c5d2e0}
+:root[data-theme="dark"] .chip:hover{background:#1c3149;color:#fff}
+:root[data-theme="dark"] .client-card{background:#121f2e;border-color:#2b3d52;color:var(--fg);box-shadow:0 10px 26px rgba(0,0,0,.18)}
+:root[data-theme="dark"] .client-card:hover{background:#17283a;border-color:#405a76;box-shadow:0 14px 30px rgba(0,0,0,.26)}
+:root[data-theme="dark"] .client-wordmark{color:#f0f5fb}
+:root[data-theme="dark"] .client-meta{color:#9eafc3}
+:root[data-theme="dark"] .client-card p{color:#bdcada}
+:root[data-theme="dark"] .client-link{color:#8ac8e8}
+:root[data-theme="dark"] .client-logo{background:#f5f7fa}
+:root[data-theme="dark"] .mhv-card{border-color:#2d4159;box-shadow:0 18px 48px rgba(0,0,0,.3)}
+:root[data-theme="dark"] .companywork-card{background:radial-gradient(ellipse at 88% 0%,rgba(72,137,202,.22),transparent 48%),linear-gradient(135deg,#10233b,#091321)}
+:root[data-theme="dark"] .mhv-badge{background:#e2c27d;color:#181a1d}
+:root[data-theme="dark"] .mhv-badge.alt{color:#9bd8f1;border-color:rgba(138,200,232,.42);background:rgba(138,200,232,.06)}
+:root[data-theme="dark"] .mhv-mini-card{background:#111e2c;border-color:#2c3f55;box-shadow:0 12px 30px rgba(0,0,0,.28)}
+:root[data-theme="dark"] .mhv-mini-title{color:var(--fg)}
+:root[data-theme="dark"] .mhv-mini-desc{color:#bac9d9}
+:root[data-theme="dark"] .mhv-mini-tags span{background:#0d1825;border-color:#31465e;color:#c2d0df}
+:root[data-theme="dark"] .mhv-more{border-top-color:#30445b}
+:root[data-theme="dark"] .mhv-more summary{color:#8ac8e8}
+:root[data-theme="dark"] .mhv-more summary::before{border-color:#49617c}
+:root[data-theme="dark"] .mhv-more .mhv-features{background:#17283b;border-color:#3a506b}
+:root[data-theme="dark"] .mhv-more .mhv-feature{background:#111e2d}
+:root[data-theme="dark"] .mhv-more .mhv-feature-title{color:#edf4fc}
+:root[data-theme="dark"] .mhv-more .mhv-feature-desc{color:#b9c9d9}
+:root[data-theme="dark"] .mhv-feature-title{color:#f3f6fb}
+:root[data-theme="dark"] .mhv-feature-desc{color:#c3d0df}
+:root[data-theme="dark"] #imdb .mhv-card{border-color:#3c3521}
+:root[data-theme="dark"] .dw-shell{background:radial-gradient(ellipse at 50% 0%,rgba(77,139,205,.18),transparent 62%),linear-gradient(180deg,#101d2c,#080e16);border-color:#2a3b50}
+:root[data-theme="dark"] .dw-empty{color:#9eafc3}
+:root[data-theme="dark"] .dw-caption p{color:#9eafc3}
+:root[data-theme="dark"] .stats{background:#111e2d;border-color:#293c52}
+:root[data-theme="dark"] .stat-num{background:linear-gradient(135deg,#f3f7fc,#9bb4d1);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+:root[data-theme="dark"] .stat-label{color:#b3c2d2}
+:root[data-theme="dark"] #toolbox{background:transparent}
+:root[data-theme="dark"] .toolbox-cubes{opacity:.19}
+:root[data-theme="dark"] #all-repos{background:#0b1420}
+:root[data-theme="dark"] #all-repos section{background:transparent}
+:root[data-theme="dark"] #grid{background:#2b3c50;border-color:#2b3c50}
+:root[data-theme="dark"] .repo-card{background:#111f2f;color:var(--fg)}
+:root[data-theme="dark"] .repo-card:hover{background:#1a2c41}
+:root[data-theme="dark"] .repo-name{color:#f2f6fb}
+:root[data-theme="dark"] .repo-desc{color:#bdcada}
+:root[data-theme="dark"] .repo-meta{color:#9eb0c4}
+:root[data-theme="dark"] .repo-arrow{color:#8ac8e8}
+:root[data-theme="dark"] .live-badge{background:rgba(138,200,232,.1);border-color:rgba(138,200,232,.32);color:#a7ddf4}
+:root[data-theme="dark"] #loading{color:#9eafc3}
+:root[data-theme="dark"] .contact-card{background:#121f2e;border-color:#2c3f54;box-shadow:0 18px 50px rgba(0,0,0,.3)}
+:root[data-theme="dark"] .contact-copy{color:#c0ccda}
+:root[data-theme="dark"] .contact-email{color:#9bd8f1}
+:root[data-theme="dark"] .contact-field label{color:#d5dfeb}
+:root[data-theme="dark"] .contact-field input,
+:root[data-theme="dark"] .contact-field textarea{background:#0b1521;border-color:#3a5068;color:#f0f5fb}
+:root[data-theme="dark"] .contact-field input::placeholder,
+:root[data-theme="dark"] .contact-field textarea::placeholder{color:#8295aa}
+:root[data-theme="dark"] .contact-field input:focus,
+:root[data-theme="dark"] .contact-field textarea:focus{border-color:#8ac8e8;box-shadow:0 0 0 3px rgba(138,200,232,.16)}
+:root[data-theme="dark"] .contact-status{color:#9be0b2}
+:root[data-theme="dark"] footer{background:#080e16;border-color:#26394d}
+:root[data-theme="dark"] .foot-name{color:#eff5fc}
+:root[data-theme="dark"] .foot-link{color:#bfccda}
+:root[data-theme="dark"] .foot-link:hover{color:#fff}
+:root[data-theme="dark"] .foot-copy{color:#8799ae}
+:root[data-theme="dark"] ::selection{background:#2b6ea9;color:#fff}
+
+
+/* Homepage logo — particle-built A with the same green accent as the favicon. */
+.hero-mark-wrap{width:clamp(230px,30vw,370px);height:clamp(215px,28vw,330px);margin:0 auto -.2rem;cursor:pointer}
+.hero-mark-wrap .hero-name-canvas{filter:drop-shadow(0 0 9px rgba(53,196,106,.14))}
+.hero-brand-name{font-size:clamp(1.3rem,2.4vw,1.75rem);font-weight:700;letter-spacing:-.055em;color:var(--fg);margin:0 auto 1.15rem}
+@media(max-width:700px){
+ .hero-mark-wrap{width:clamp(215px,66vw,290px);height:clamp(205px,62vw,275px);margin-bottom:-.35rem}
+ .hero-brand-name{font-size:1.35rem;margin-bottom:1rem}
+}
+@media(max-width:390px){
+ .hero-mark-wrap{width:220px;height:210px}
+}
+
 </style>
 </head>
 <script>
@@ -709,10 +834,11 @@ footer{background:#0d2748;border-top:1px solid #16385f}
   <div class="orb-bg" id="orbBg"></div>
   <div class="hero-content">
     <p class="hero-tag reveal">adminmossel · Meppel</p>
-    <div class="hero-name-wrap reveal-scale d1" id="heroNameWrap" aria-label="adminmossel">
+    <div class="hero-name-wrap hero-mark-wrap reveal-scale d1" id="heroNameWrap" aria-label="adminmossel logo, een A met groene stip">
       <canvas class="hero-name-canvas" id="heroNameCanvas" aria-hidden="true"></canvas>
-      <span class="hero-name-sr">adminmossel</span>
+      <span class="hero-name-sr">adminmossel — logo met hoofdletter A en groene stip</span>
     </div>
+    <div class="hero-brand-name" aria-hidden="true">adminmossel</div>
     <p class="hero-sub reveal d2"><strong data-nl="Ik maak websites, webapps en kleine tools." data-en="I make websites, web apps and small tools.">Ik maak websites, webapps en kleine tools.</strong><br><span data-nl="Soms in opdracht, soms omdat ik zelf iets mis. Alles begint met een idee en een hoop uitproberen." data-en="Sometimes for clients, sometimes because I want something that doesn’t exist yet. It usually starts with an idea and a lot of trying things out.">Soms in opdracht, soms omdat ik zelf iets mis. Alles begint met een idee en een hoop uitproberen.</span></p>
     <div class="hero-actions reveal d3">
       <a class="spec-btn" href="#spotlight" id="ctaPrimary">
@@ -1267,7 +1393,7 @@ function ParticleHero(wrap, canvas, text, opts){
     canvas.height = Math.max(1,Math.floor(height*dpr));
     ctx.setTransform(dpr,0,0,dpr,0,0);
 
-    var resolvedSize = Math.max(46, Math.min(height*.72, width*.16));
+    var resolvedSize = cfg.mark ? Math.max(88, Math.min(height*.78, width*.62)) : Math.max(46, Math.min(height*.72, width*.16));
     var family = "'Sora',sans-serif";
     var font = weight+' '+resolvedSize+'px '+family;
 
@@ -1283,7 +1409,7 @@ function ParticleHero(wrap, canvas, text, opts){
     var octx = off.getContext('2d',{willReadFrequently:true});
     octx.font = font;
     var metrics = octx.measureText(text);
-    var maxW = width*.94;
+    var maxW = width*(cfg.mark?.66:.94);
     if(metrics.width > maxW){
       resolvedSize = Math.max(18, resolvedSize*(maxW/metrics.width));
       font = weight+' '+resolvedSize+'px '+family;
@@ -1296,18 +1422,33 @@ function ParticleHero(wrap, canvas, text, opts){
     var desc = Math.ceil(metrics.actualBoundingBoxDescent||resolvedSize*.22);
     var pad = Math.max(10, Math.ceil(resolvedSize*.08));
     var tw = Math.max(1,left+right), th = Math.max(1,asc+desc);
-    off.width = tw+pad*2; off.height = th+pad*2;
+    var dotRadius = cfg.mark ? Math.max(7,resolvedSize*.075) : 0;
+    var dotGap = cfg.mark ? Math.max(5,resolvedSize*.055) : 0;
+    var markTop = cfg.mark ? dotRadius*2+dotGap : 0;
+    off.width = tw+pad*2; off.height = th+pad*2+markTop;
     octx.clearRect(0,0,off.width,off.height);
     octx.font = font; octx.textAlign='left'; octx.textBaseline='alphabetic'; octx.fillStyle='#fff';
-    octx.fillText(text, pad-left, pad+asc);
+    var baseline = pad+markTop+asc;
+    octx.fillText(text, pad-left, baseline);
+    if(cfg.mark){
+      octx.beginPath();
+      octx.arc(off.width/2,pad+dotRadius,dotRadius,0,Math.PI*2);
+      octx.fillStyle=cfg.dotColor||'#35c46a';
+      octx.fill();
+    }
 
     var img = octx.getImageData(0,0,off.width,off.height);
     var targets = [];
     var step = Math.max(2, Math.floor(cfg.density));
     for(var y=0;y<off.height;y+=step){
       for(var x=0;x<off.width;x+=step){
-        var a = img.data[(y*off.width+x)*4+3];
-        if(a>40) targets.push({x: width/2 - off.width/2 + x, y: height/2 - off.height/2 + y, alpha:a/255});
+        var pixel=(y*off.width+x)*4;
+        var a = img.data[pixel+3];
+        if(a>40){
+          var red=img.data[pixel], green=img.data[pixel+1], blue=img.data[pixel+2];
+          var isBrandDot=!!cfg.mark && green>red*1.35 && green>blue*1.12 && green>85;
+          targets.push({x: width/2 - off.width/2 + x, y: height/2 - off.height/2 + y, alpha:a/255, brandDot:isBrandDot});
+        }
       }
     }
     var maxParticles = Math.max(700, Math.min(4200, Math.floor((width*height)/95)));
@@ -1319,7 +1460,7 @@ function ParticleHero(wrap, canvas, text, opts){
       var seed = ((i*9301+49297)%233280)/233280;
       var depth = .45 + (((i*233+97)%1000)/1000)*.9;
       var blend = clamp(t.x/Math.max(1,width) + (seed-.5)*.35, 0, 1);
-      var color = css(mix(baseRgb,hiRgb,blend));
+      var color = t.brandDot ? (cfg.dotColor||'#35c46a') : css(mix(baseRgb,hiRgb,blend));
       var angle = seed*Math.PI*2;
       var dist = (reducedMotion?0:cfg.scatter)*(.35+depth*.75);
       var sx = t.x + Math.cos(angle)*dist + (seed-.5)*cfg.scatter*.45;
@@ -1351,7 +1492,7 @@ function ParticleHero(wrap, canvas, text, opts){
   canvas.addEventListener('pointerleave', function(){ pointer.active=false; });
   wrap.addEventListener('click', function(){ startGather(true); });
 
-  if(cfg.glow && !reducedMotion){ canvas.style.filter = 'drop-shadow(0 0 5px rgba(52,170,220,.5))'; }
+  if(cfg.glow && !reducedMotion){ canvas.style.filter = cfg.mark ? 'drop-shadow(0 0 10px rgba(53,196,106,.18))' : 'drop-shadow(0 0 5px rgba(52,170,220,.5))'; }
 
   new ResizeObserver(queueSample).observe(wrap);
   sample();
@@ -1359,7 +1500,7 @@ function ParticleHero(wrap, canvas, text, opts){
 
 var heroWrap = document.getElementById('heroNameWrap');
 var heroCanvas = document.getElementById('heroNameCanvas');
-if(heroWrap && heroCanvas){ ParticleHero(heroWrap, heroCanvas, 'adminmossel', {color:'#17314f',highlight:'#3778bd',particleSize:2.2}); }
+if(heroWrap && heroCanvas){ ParticleHero(heroWrap, heroCanvas, 'A', {mark:true,color:'#17314f',highlight:'#3778bd',dotColor:'#35c46a',particleSize:2.45,density:3.2,scatter:112,idleDrift:.34,pointerRepel:40,repelRadius:116}); }
 
 /* ---------------------------------------------------------
    2) ORB — ambient WebGL glow behind the hero (ported from ogl)
